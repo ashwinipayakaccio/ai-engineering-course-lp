@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Engineering Course Online | Certification + Placement | AccioJob</title>
+<meta name="description" content="India's most job-focused AI engineering course online. Live classes, LLM + RAG + AI agent projects, AI engineer certification, and placement support. Batch starting soon.">
+<link rel="canonical" href="https://acciojob.com/ai-engineering-course-online">
+<meta property="og:title" content="AI Engineering Course Online — Build Real AI Systems | AccioJob">
+<meta property="og:description" content="Go from zero to job-ready AI engineer. Live online classes, LLM projects, RAG pipelines, AI agent systems, and end-to-end placement support. Certificate from Skill India – Medhavi Skills University.">
+<meta property="og:type" content="website">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+[{
+  "@context":"https://schema.org","@type":"Course",
+  "name":"AI Engineering Course Online — Java Full Stack + AI Engineering",
+  "description":"India's most job-focused AI engineering course online. Learn LLMs, RAG pipelines, AI agents, LangChain, Pinecone, OpenAI API. Build 19 real AI projects with placement support.",
+  "provider":{"@type":"Organization","name":"AccioJob","url":"https://acciojob.com"},
+  "educationalCredentialAwarded":"AI Engineer Certification — Skill India – Medhavi Skills University",
+  "hasCourseInstance":{"@type":"CourseInstance","courseMode":"Online","duration":"P8M","inLanguage":"en-IN"},
+  "offers":{"@type":"Offer","price":"75000","priceCurrency":"INR","availability":"https://schema.org/InStock"},
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","ratingCount":"2000","bestRating":"5"}
+},{
+  "@context":"https://schema.org","@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"What is an AI engineering course online?","acceptedAnswer":{"@type":"Answer","text":"An AI engineering course online teaches you to design, build, and deploy AI-powered applications using LLMs, RAG pipelines, AI agents, and full-stack development. AccioJob's programme combines live online classes, 19 real AI projects, and end-to-end placement support. It is certified by Skill India – Medhavi Skills University."}},
+    {"@type":"Question","name":"Who is this AI engineering course online for?","acceptedAnswer":{"@type":"Answer","text":"Fresh engineering graduates, working professionals with 1–3 years of experience, and career switchers from non-CS backgrounds. Basic familiarity with any programming language is helpful but not required — the curriculum starts from fundamentals."}},
+    {"@type":"Question","name":"What AI tools will I learn?","acceptedAnswer":{"@type":"Answer","text":"OpenAI API (GPT-4, Whisper), LangChain, LlamaIndex, Hugging Face, Pinecone, FAISS, RAG pipelines, AI agents, prompt engineering, LoRA/PEFT fine-tuning, Docker, and AWS deployment."}},
+    {"@type":"Question","name":"Is there an AI engineer certification on completion?","acceptedAnswer":{"@type":"Answer","text":"Yes. Graduates receive an AI Engineer Certification co-certified by Skill India – Medhavi Skills University, authenticated on the Skill India Portal. Recognised by 500+ AccioJob hiring partners."}},
+    {"@type":"Question","name":"What jobs can I get after this course?","acceptedAnswer":{"@type":"Answer","text":"AI Engineer, ML Engineer, LLM Application Developer, Full-Stack AI Developer, Prompt Engineer, and AI Product Engineer. Average placement: 7.4 LPA. Highest: 41 LPA. 500+ hiring partners."}},
+    {"@type":"Question","name":"What is the fee and is EMI available?","acceptedAnswer":{"@type":"Answer","text":"The total fee is ₹75,000 (original ₹1,00,000) with scholarships available up to ₹15,000. A 12-month no-cost EMI option makes the effective monthly outlay ₹6,250 with zero interest."}}
+  ]
+}]
+</script>
+<style>
+:root{
+  --dk:#0A0A0F;--dk2:#13131A;--dk3:#1A1A24;
+  --ac:#FF5C00;--ac2:#FF7A2E;--acs:rgba(255,92,0,.08);--acs2:rgba(255,92,0,.14);
+  --ow:#F8F7F4;--wh:#FFFFFF;
+  --ai-bg:#EDE9FE;--ai-tx:#5B21B6;
+  --tg-bg:#F1F5F9;--tg-tx:#475569;
+  --gn:#22C55E;
+  --tp:rgba(255,255,255,.95);--ts:rgba(255,255,255,.60);--tt:rgba(255,255,255,.35);
+  --bd:rgba(255,255,255,.08);--bl:rgba(0,0,0,.08);
+  --fd:'Syne',sans-serif;--fb:'Plus Jakarta Sans',sans-serif;
+  --nh:64px;--nhm:56px;
+  --rc:16px;--rb:10px;
+  --sc:0 4px 24px rgba(0,0,0,.08);--sch:0 8px 36px rgba(0,0,0,.16);
+  --tr:.2s ease;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--fb);font-size:16px;line-height:1.7;color:var(--dk);background:var(--wh);overflow-x:hidden}
+img{max-width:100%;height:auto}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font-family:inherit;border:none;background:none}
+ul{list-style:none}
+
+/* Typography */
+h1{font-family:var(--fd);font-weight:800;font-size:clamp(36px,5vw,60px);line-height:1.1;letter-spacing:-.04em}
+h2{font-family:var(--fd);font-weight:700;font-size:clamp(28px,3.5vw,46px);line-height:1.15;letter-spacing:-.03em}
+h3{font-family:var(--fd);font-weight:700;font-size:clamp(18px,2vw,22px);line-height:1.25;letter-spacing:-.02em}
+.lbl{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ac);margin-bottom:14px}
+.lbl::before{content:'';display:block;width:20px;height:2px;background:var(--ac);border-radius:2px}
+
+/* Layout */
+.w{width:100%;max-width:1200px;margin:0 auto;padding:0 24px}
+.sp{padding:96px 0}
+
+/* Animations */
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.6);opacity:.4}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.ah{animation:fadeUp .6s ease both}
+.d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}
+.d4{animation-delay:.4s}.d5{animation-delay:.5s}.d6{animation-delay:.6s}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
+.rv.in{opacity:1;transform:translateY(0)}
+.rv.in.rd1{transition-delay:.1s}.rv.in.rd2{transition-delay:.2s}
+.rv.in.rd3{transition-delay:.3s}.rv.in.rd4{transition-delay:.4s}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;border-radius:var(--rb);font-family:var(--fb);font-size:15px;font-weight:600;line-height:1;min-height:48px;white-space:nowrap;transition:all var(--tr)}
+.btn:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.bp{background:var(--ac);color:#fff;border:2px solid var(--ac)}
+.bp:hover{background:var(--ac2);border-color:var(--ac2);transform:translateY(-1px);box-shadow:0 4px 20px rgba(255,92,0,.35)}
+.bg{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.3)}
+.bg:hover{border-color:rgba(255,255,255,.6);background:rgba(255,255,255,.06)}
+.bw{background:#fff;color:var(--ac);border:2px solid #fff}
+.bw:hover{background:rgba(255,255,255,.9);transform:translateY(-1px)}
+.bwo{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}
+.bwo:hover{background:rgba(255,255,255,.08)}
+.bfull{width:100%}
+
+/* Tags */
+.tag{display:inline-flex;align-items:center;padding:4px 10px;border-radius:6px;font-size:12px;font-weight:600;line-height:1.4}
+.tai{background:var(--ai-bg);color:var(--ai-tx)}
+.tth{background:var(--tg-bg);color:var(--tg-tx)}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:100px;font-size:12px;font-weight:600;line-height:1}
+.bdk{background:rgba(255,255,255,.08);color:rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.12)}
+.bpop{background:var(--ac);color:#fff}
+.bsch{background:#7C3AED;color:#fff}
+.bgn{background:rgba(34,197,94,.15);color:#22C55E;border:1px solid rgba(34,197,94,.3)}
+.pdot{width:8px;height:8px;border-radius:50%;background:var(--gn);animation:pulse 2s ease-in-out infinite;flex-shrink:0}
+
+/* Grid texture */
+.gtx{position:relative;overflow:hidden}
+.gtx::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,92,0,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,92,0,.055) 1px,transparent 1px);background-size:50px 50px;-webkit-mask-image:radial-gradient(ellipse at 50% 0%,black 0%,transparent 72%);mask-image:radial-gradient(ellipse at 50% 0%,black 0%,transparent 72%);pointer-events:none;z-index:0}
+
+/* ── 01 NAV ── */
+.nav{position:fixed;top:0;left:0;right:0;z-index:900;height:var(--nh);display:flex;align-items:center;transition:background .3s ease,border-color .3s ease;border-bottom:1px solid transparent}
+.nav.sc{background:rgba(10,10,15,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom-color:rgba(255,255,255,.07)}
+.nav-i{width:100%;max-width:1200px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.nav-logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.nav-lm{width:36px;height:36px;background:var(--ac);border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-weight:800;font-size:17px;color:#fff}
+.nav-lt{font-family:var(--fd);font-weight:800;font-size:20px;color:#fff;letter-spacing:-.02em}
+.nav-lnk{display:flex;align-items:center;gap:32px}
+.nav-lnk a{font-size:14px;font-weight:500;color:rgba(255,255,255,.7);transition:color var(--tr)}
+.nav-lnk a:hover{color:#fff}
+.nav-cta{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.ham{display:none;flex-direction:column;gap:5px;padding:10px;cursor:pointer;min-height:44px;min-width:44px;align-items:center;justify-content:center}
+.ham span{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:all .3s ease}
+.ham.op span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.ham.op span:nth-child(2){opacity:0}
+.ham.op span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mob-menu{position:fixed;top:var(--nhm);left:0;right:0;background:rgba(10,10,15,.98);backdrop-filter:blur(20px);padding:16px 24px 28px;display:flex;flex-direction:column;gap:2px;transform:translateY(-110%);transition:transform .35s ease;z-index:899;border-bottom:1px solid var(--bd)}
+.mob-menu.op{transform:translateY(0)}
+.mob-menu a{font-size:17px;font-weight:500;color:rgba(255,255,255,.8);padding:14px 0;border-bottom:1px solid var(--bd);display:block;transition:color var(--tr)}
+.mob-menu a:hover{color:#fff}
+.mob-menu .btn{margin-top:16px;width:100%}
+
+/* ── 02 HERO ── */
+.hero{position:relative;min-height:100vh;background:var(--dk);display:flex;align-items:center;padding-top:var(--nh)}
+.hero-glow{position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:900px;height:600px;background:radial-gradient(ellipse,rgba(255,92,0,.16) 0%,transparent 62%);pointer-events:none;z-index:1}
+.hero-i{position:relative;z-index:2;width:100%;max-width:1200px;margin:0 auto;padding:64px 24px;display:grid;grid-template-columns:1fr 420px;gap:60px;align-items:center}
+.hero-bdg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.hero-h1{color:#fff;margin-bottom:20px}
+.hero-h1 em{color:var(--ac);font-style:normal}
+.hero-sub{font-size:18px;color:rgba(255,255,255,.68);line-height:1.7;max-width:520px;margin-bottom:32px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-pills{display:none;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}
+.hpill{background:rgba(255,255,255,.05);border:1px solid var(--bd);border-radius:12px;padding:14px;text-align:center}
+.hpn{font-family:var(--fd);font-size:22px;font-weight:800;color:var(--ac);line-height:1;margin-bottom:4px}
+.hpl{font-size:11px;color:var(--ts);font-weight:500}
+
+/* Hero form card */
+.hfc{background:var(--dk2);border:1px solid var(--bd);border-radius:20px;padding:28px;box-shadow:0 24px 64px rgba(0,0,0,.5)}
+.hsg{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--bd);border-radius:12px;overflow:hidden;margin-bottom:18px}
+.hsi{background:var(--dk3);padding:16px;text-align:center}
+.hsn{font-family:var(--fd);font-size:24px;font-weight:800;color:var(--ac);line-height:1;margin-bottom:4px}
+.hsl{font-size:11px;color:var(--ts);font-weight:500}
+.hnb{display:flex;align-items:center;justify-content:space-between;padding:11px 14px;background:rgba(255,92,0,.08);border:1px solid rgba(255,92,0,.2);border-radius:10px;margin-bottom:18px}
+.hnbl{font-size:11px;font-weight:700;color:var(--ac);letter-spacing:.06em;text-transform:uppercase}
+.hnbd{font-size:14px;font-weight:700;color:#fff}
+.ftitle{font-family:var(--fd);font-size:17px;font-weight:700;color:#fff;margin-bottom:14px}
+.lf{display:flex;flex-direction:column;gap:10px}
+.fl{font-size:11px;font-weight:600;color:var(--ts);letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px;display:block}
+.fi,.fs{width:100%;padding:11px 13px;background:var(--dk3);border:1px solid var(--bd);border-radius:8px;font-family:var(--fb);font-size:14px;color:#fff;transition:border-color var(--tr);min-height:44px;-webkit-appearance:none;appearance:none}
+.fi::placeholder{color:rgba(255,255,255,.28)}
+.fi:focus,.fs:focus{outline:none;border-color:var(--ac);background:rgba(255,92,0,.04)}
+.fs{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='7' viewBox='0 0 12 7'%3E%3Cpath fill='none' stroke='rgba(255,255,255,0.4)' stroke-width='1.5' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;padding-right:36px;cursor:pointer}
+.fs option{background:var(--dk2);color:#fff}
+.fsub{width:100%;padding:14px;background:var(--ac);color:#fff;border-radius:10px;font-family:var(--fb);font-size:15px;font-weight:700;cursor:pointer;transition:all var(--tr);min-height:50px;margin-top:4px;letter-spacing:.01em;border:none}
+.fsub:hover{background:var(--ac2);transform:translateY(-1px);box-shadow:0 6px 24px rgba(255,92,0,.4)}
+.fsub:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.fprv{font-size:11px;color:var(--tt);text-align:center;margin-top:6px}
+
+/* ── 03 TRUST BAR ── */
+.trust{background:var(--dk2);border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);padding:0}
+.trust-i{display:flex;align-items:stretch;justify-content:center;flex-wrap:wrap}
+.ti{display:flex;align-items:center;gap:11px;padding:18px 28px;border-right:1px solid var(--bd)}
+.ti:last-child{border-right:none}
+.tic{width:34px;height:34px;background:var(--acs);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.tic svg{width:16px;height:16px;fill:var(--ac)}
+.tiv{font-family:var(--fd);font-size:15px;font-weight:700;color:#fff;line-height:1}
+.tid{font-size:12px;color:var(--ts);font-weight:500;margin-top:2px}
+
+/* ── 04 COURSES ── */
+.courses{background:var(--ow)}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+.cc{background:var(--wh);border-radius:var(--rc);padding:32px;border:1px solid var(--bl);box-shadow:var(--sc);position:relative;transition:transform var(--tr),box-shadow var(--tr)}
+.cc:hover{transform:translateY(-3px);box-shadow:var(--sch)}
+.cc.ft{border:2px solid var(--ac)}
+.cc-top{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:8px}
+.cc-dur{font-size:13px;font-weight:600;color:#64748B;margin-bottom:14px;display:flex;align-items:center;gap:6px}
+.cc-title{font-family:var(--fd);font-size:21px;font-weight:800;color:var(--dk);margin-bottom:4px;line-height:1.25;letter-spacing:-.02em}
+.cc-sub{font-size:13px;font-weight:500;color:var(--ac);margin-bottom:14px}
+.cc-desc{font-size:14px;color:#64748B;line-height:1.65;margin-bottom:20px}
+.cc-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+.cc-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:24px}
+.css-i{background:var(--ow);border-radius:10px;padding:12px 8px;text-align:center}
+.css-n{font-family:var(--fd);font-size:17px;font-weight:800;color:var(--ac);line-height:1;margin-bottom:4px}
+.css-l{font-size:11px;color:#64748B;font-weight:600}
+.cc-act{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+
+/* ── 05 WHY ── */
+.why{background:var(--dk)}
+.why-intro{font-size:17px;color:rgba(255,255,255,.62);max-width:580px;margin:14px 0 52px;line-height:1.7}
+.wg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.wc{background:var(--dk2);border:1px solid var(--bd);border-radius:var(--rc);padding:32px;transition:transform var(--tr),box-shadow var(--tr)}
+.wc:hover{transform:translateY(-3px);box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.ws{font-family:var(--fd);font-size:52px;font-weight:800;color:var(--ac);line-height:1;letter-spacing:-.04em;margin-bottom:10px}
+.wt{font-family:var(--fd);font-size:16px;font-weight:700;color:var(--tp);margin-bottom:10px}
+.wd{font-size:14px;color:var(--ts);line-height:1.65}
+
+/* ── 06 HOW ── */
+.how{background:var(--wh)}
+.hg{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+.hc{background:var(--wh);border:1px solid var(--bl);border-radius:var(--rc);padding:32px;box-shadow:var(--sc);transition:transform var(--tr),box-shadow var(--tr)}
+.hc:hover{transform:translateY(-2px);box-shadow:var(--sch)}
+.hi{width:52px;height:52px;background:var(--acs);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.hi svg{width:24px;height:24px;fill:var(--ac)}
+.hm{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.ht{font-family:var(--fd);font-size:18px;font-weight:700;color:var(--dk)}
+.hb2{font-size:12px;font-weight:700;color:var(--ac);background:var(--acs);padding:4px 10px;border-radius:100px;white-space:nowrap}
+.hdesc{font-size:14px;color:#64748B;line-height:1.65}
+
+/* ── 07 CURRICULUM ── */
+.curr{background:var(--ow)}
+.curr-intro{font-size:16px;color:#64748B;margin:10px 0 36px}
+.cl{display:grid;grid-template-columns:272px 1fr;gap:20px;min-height:460px}
+.csb{display:flex;flex-direction:column;gap:3px}
+.ctab{display:flex;align-items:center;gap:12px;padding:13px 15px;border-radius:10px;cursor:pointer;transition:all var(--tr);border:1px solid transparent;background:transparent;text-align:left;width:100%}
+.ctab:hover{background:rgba(255,92,0,.06);border-color:rgba(255,92,0,.15)}
+.ctab:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.ctab.ac{background:var(--ac);border-color:var(--ac)}
+.ctab.ac .tnum,.ctab.ac .tnm{color:#fff}
+.tnum{font-family:var(--fd);font-size:12px;font-weight:800;color:var(--ac);min-width:26px;transition:color var(--tr)}
+.ctab.ac .tnum{color:rgba(255,255,255,.7)}
+.tnm{font-size:13px;font-weight:600;color:var(--dk);line-height:1.35;transition:color var(--tr);flex:1}
+.taibl{font-size:9px;font-weight:700;background:rgba(255,255,255,.25);color:#fff;padding:2px 7px;border-radius:100px;letter-spacing:.04em;text-transform:uppercase;flex-shrink:0;white-space:nowrap}
+/* Mobile tabs */
+.ctabs-m{display:none;overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;gap:8px;padding-bottom:4px;margin-bottom:18px;scrollbar-width:none}
+.ctabs-m::-webkit-scrollbar{display:none}
+.ctabs-m .ctab{scroll-snap-align:start;flex-shrink:0;width:auto;padding:10px 15px;white-space:nowrap}
+/* Panel */
+.cpn{background:var(--wh);border:1px solid var(--bl);border-radius:var(--rc);padding:36px;display:none}
+.cpn.ac{display:block}
+.put{font-size:11px;font-weight:700;color:var(--ac);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+.ptitle{font-family:var(--fd);font-size:22px;font-weight:800;color:var(--dk);margin-bottom:24px;letter-spacing:-.02em}
+.ptopics{display:flex;flex-direction:column;gap:13px;margin-bottom:22px}
+.tp{display:flex;gap:14px;align-items:flex-start}
+.tpdot{width:8px;height:8px;border-radius:50%;background:#CBD5E1;flex-shrink:0;margin-top:7px}
+.tpdot.a{background:var(--ac)}
+.tpn{font-size:15px;font-weight:600;color:var(--dk);line-height:1;margin-bottom:3px}
+.tps{font-size:13px;color:#64748B}
+.aical{background:rgba(255,92,0,.06);border:1px solid rgba(255,92,0,.2);border-left:3px solid var(--ac);border-radius:10px;padding:16px 20px;margin-top:6px}
+.aical-l{font-size:11px;font-weight:700;color:var(--ac);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.aical-t{font-size:14px;color:#475569;line-height:1.6}
+
+/* ── 08 PROJECTS ── */
+.proj{background:var(--wh)}
+.proj-intro{font-size:16px;color:#64748B;margin:10px 0 36px}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.pc{border:1px solid var(--bl);border-radius:var(--rc);overflow:hidden;transition:transform var(--tr),box-shadow var(--tr)}
+.pc:hover{transform:translateY(-4px);box-shadow:0 14px 44px rgba(0,0,0,.13)}
+.pt{position:relative;background:var(--dk);padding:28px;overflow:hidden}
+.pt::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,92,0,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,92,0,.05) 1px,transparent 1px);background-size:28px 28px}
+.pico{position:relative;z-index:1;width:46px;height:46px;background:var(--acs2);border:1px solid rgba(255,92,0,.2);border-radius:11px;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.pico svg{width:22px;height:22px;fill:var(--ac)}
+.pnm{position:relative;z-index:1;font-family:var(--fd);font-size:15px;font-weight:700;color:#fff;line-height:1.3}
+.pb{background:var(--wh);padding:18px}
+.ptags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px}
+.pdesc{font-size:13px;color:#475569;line-height:1.6}
+.pm{text-align:center;margin-top:32px}
+.pm a{font-size:14px;font-weight:600;color:var(--ac);text-decoration:underline;text-underline-offset:3px}
+
+/* ── 09 CERT ── */
+.cert{background:var(--ow)}
+.cert-l{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-top:48px}
+.cert-body{font-size:16px;color:#475569;line-height:1.7;margin:12px 0 0}
+.cert-hl{display:flex;flex-direction:column;gap:20px;margin-top:28px}
+.ch{display:flex;gap:14px;align-items:flex-start}
+.chi{width:40px;height:40px;background:var(--acs);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.chi svg{width:18px;height:18px;fill:var(--ac)}
+.cht{font-size:15px;font-weight:700;color:var(--dk);margin-bottom:4px}
+.chd{font-size:13px;color:#64748B;line-height:1.55}
+/* Mock cert */
+.mc{background:var(--dk);border-radius:20px;padding:40px;box-shadow:0 24px 64px rgba(0,0,0,.2);position:relative;overflow:hidden;animation:float 5s ease-in-out infinite}
+.mc::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,92,0,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,92,0,.04) 1px,transparent 1px);background-size:28px 28px}
+.mc-i{position:relative;z-index:1}
+.mc-lr{display:flex;align-items:center;gap:10px;margin-bottom:28px}
+.mc-lb{width:38px;height:38px;background:var(--ac);border-radius:9px;display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-weight:800;font-size:15px;color:#fff}
+.mc-ln{font-family:var(--fd);font-size:17px;font-weight:800;color:#fff}
+.mc-pres{font-size:11px;font-weight:600;color:var(--ts);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.mc-cert{font-size:13px;color:rgba(255,255,255,.45);margin-bottom:3px}
+.mc-name{font-family:var(--fd);font-size:26px;font-weight:800;color:#fff;letter-spacing:-.02em;margin-bottom:3px}
+.mc-cname{font-size:12px;color:var(--ac);font-weight:600;margin-bottom:22px}
+.mc-div{height:1px;background:var(--bd);margin-bottom:18px}
+.mc-seals{display:flex;gap:14px;align-items:center}
+.mcs{display:flex;flex-direction:column;align-items:center;gap:5px}
+.mcs-i{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.15);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;color:rgba(255,255,255,.75);background:rgba(255,255,255,.06);letter-spacing:.02em}
+.mcs-l{font-size:9px;color:rgba(255,255,255,.38);text-align:center;font-weight:600;letter-spacing:.04em;max-width:58px;line-height:1.3}
+
+/* ── 10 TESTIMONIALS ── */
+.test{background:var(--wh)}
+.tg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.tc{background:var(--wh);border:1px solid var(--bl);border-radius:var(--rc);padding:28px;box-shadow:var(--sc);display:flex;flex-direction:column;transition:transform var(--tr),box-shadow var(--tr)}
+.tc:hover{transform:translateY(-2px);box-shadow:var(--sch)}
+.tq{font-size:15px;color:#1E293B;line-height:1.7;font-style:italic;flex:1;margin-bottom:24px;position:relative;padding-left:16px}
+.tq::before{content:'"';position:absolute;left:0;top:-6px;font-family:var(--fd);font-size:36px;color:var(--ac);line-height:1}
+.tf{display:flex;align-items:center;gap:12px}
+.tav{width:44px;height:44px;border-radius:50%;background:var(--ac);display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-size:14px;font-weight:800;color:#fff;flex-shrink:0}
+.tin{flex:1}
+.tnme{font-size:14px;font-weight:700;color:var(--dk);line-height:1;margin-bottom:3px}
+.trole{font-size:12px;color:#64748B}
+.tsal{font-family:var(--fd);font-size:13px;font-weight:800;color:var(--ac);background:var(--acs);padding:4px 10px;border-radius:6px;border:1px solid rgba(255,92,0,.15);white-space:nowrap}
+
+/* ── 11 INSTRUCTORS ── */
+.instr{background:var(--ow)}
+.ig{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+.ic{background:var(--wh);border:1px solid var(--bl);border-radius:var(--rc);padding:32px;box-shadow:var(--sc);display:flex;gap:20px;transition:transform var(--tr),box-shadow var(--tr)}
+.ic:hover{transform:translateY(-2px);box-shadow:var(--sch)}
+.iav{width:72px;height:72px;border-radius:16px;background:linear-gradient(135deg,var(--ac),#FF8A4C);display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-size:22px;font-weight:800;color:#fff;flex-shrink:0}
+.inm{font-family:var(--fd);font-size:18px;font-weight:700;color:var(--dk);margin-bottom:4px}
+.itti{font-size:13px;color:var(--ac);font-weight:600;margin-bottom:8px}
+.ib{font-size:13px;color:#64748B;line-height:1.6;margin-bottom:12px}
+.itags{display:flex;flex-wrap:wrap;gap:6px}
+
+/* ── 12 PRICING ── */
+.pricing{background:var(--dk)}
+.psub{font-size:16px;color:var(--ts);margin:10px 0 44px}
+.pg2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.prc{background:var(--dk2);border:1px solid var(--bd);border-radius:20px;padding:36px;transition:transform var(--tr)}
+.prc:hover{transform:translateY(-3px)}
+.prc.ftp{border-color:var(--ac)}
+.ptrack{font-size:12px;font-weight:700;color:var(--ts);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+.ptitle2{font-family:var(--fd);font-size:20px;font-weight:800;color:#fff;margin-bottom:20px}
+.por{font-size:14px;color:var(--tt);text-decoration:line-through;margin-bottom:4px}
+.pcur{font-family:var(--fd);font-size:38px;font-weight:800;color:#fff;line-height:1;letter-spacing:-.04em}
+.pcur span{font-size:18px;color:var(--ts);font-weight:600;letter-spacing:0}
+.pemi{font-size:13px;color:var(--gn);font-weight:600;margin:8px 0 22px;display:flex;align-items:center;gap:6px}
+.pdiv{height:1px;background:var(--bd);margin-bottom:22px}
+.pfl{display:flex;flex-direction:column;gap:12px;margin-bottom:28px}
+.pfi{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:rgba(255,255,255,.8);line-height:1.45}
+.pck{width:18px;height:18px;background:rgba(255,92,0,.15);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.pck svg{width:10px;height:10px;fill:var(--ac)}
+
+/* ── 13 FAQ ── */
+.faq{background:var(--wh)}
+.fl2{max-width:800px;margin:44px auto 0;display:flex;flex-direction:column;gap:8px}
+.fi2{border:1px solid var(--bl);border-radius:12px;overflow:hidden;background:var(--wh)}
+.ftog{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;text-align:left;cursor:pointer;background:none;border:none;font-family:inherit;min-height:64px}
+.ftog:focus-visible{outline:3px solid var(--ac);outline-offset:-3px;border-radius:12px}
+.fq{font-size:16px;font-weight:600;color:var(--dk);line-height:1.45;flex:1}
+.fic{width:28px;height:28px;border-radius:50%;border:1.5px solid #CBD5E1;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:transform .35s ease,border-color var(--tr),background var(--tr)}
+.fic svg{width:12px;height:12px;fill:#64748B;transition:fill var(--tr)}
+.fi2.op .fic{transform:rotate(45deg);border-color:var(--ac);background:var(--acs)}
+.fi2.op .fic svg{fill:var(--ac)}
+.fa{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.fa-i{padding:0 24px 20px;font-size:15px;color:#475569;line-height:1.7}
+
+/* ── 14 CTA BANNER ── */
+.ctab2{position:relative;background:var(--ac);overflow:hidden;text-align:center;padding:96px 24px}
+.ctab2::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:40px 40px;pointer-events:none}
+.ctab2-i{position:relative;z-index:1;max-width:640px;margin:0 auto}
+.ctab2 h2{color:#fff;margin-bottom:14px}
+.ctab2-sub{font-size:18px;color:rgba(255,255,255,.85);margin-bottom:40px;line-height:1.6}
+.ctab2-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* ── 15 FOOTER ── */
+.footer{background:var(--dk);border-top:1px solid var(--bd);padding:64px 0 0}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:48px;padding-bottom:48px;border-bottom:1px solid var(--bd)}
+.fc-title{font-size:12px;font-weight:700;color:rgba(255,255,255,.38);letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
+.fbrand{font-size:14px;color:var(--ts);line-height:1.65;margin:12px 0 20px;max-width:270px}
+.fsoc{display:flex;gap:10px}
+.fsl{width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.06);border:1px solid var(--bd);display:flex;align-items:center;justify-content:center;transition:all var(--tr)}
+.fsl:hover{background:var(--acs);border-color:rgba(255,92,0,.3)}
+.fsl svg{width:14px;height:14px;fill:rgba(255,255,255,.6)}
+.flinks{display:flex;flex-direction:column;gap:10px}
+.flink{font-size:14px;color:var(--ts);transition:color var(--tr)}
+.flink:hover{color:#fff}
+.fcon{display:flex;align-items:flex-start;gap:10px;font-size:14px;color:var(--ts);line-height:1.55;margin-bottom:12px}
+.fcon svg{width:14px;height:14px;fill:rgba(255,255,255,.4);flex-shrink:0;margin-top:3px}
+.fbot{padding:20px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.fcop{font-size:13px;color:rgba(255,255,255,.32)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1199px){
+  .hero-i{grid-template-columns:1fr;gap:36px}
+  .hfc{max-width:520px}
+  .wg{grid-template-columns:1fr;gap:16px}
+  .wc{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start}
+  .ws{font-size:42px;min-width:90px}
+  .cl{grid-template-columns:240px 1fr}
+  .pg{grid-template-columns:repeat(2,1fr)}
+  .tg{grid-template-columns:repeat(2,1fr)}
+  .ig{grid-template-columns:1fr}
+  .fg{grid-template-columns:1fr 1fr;gap:32px}
+}
+@media(max-width:767px){
+  body{font-size:15px}
+  .sp{padding:64px 0}
+  .nav{height:var(--nhm)}
+  .nav-lnk,.nav-cta{display:none}
+  .ham{display:flex}
+  .hero{padding-top:var(--nhm);align-items:flex-start}
+  .hero-i{grid-template-columns:1fr;gap:0;padding:36px 20px 48px}
+  .hero-sub{font-size:16px}
+  .hfc{display:none}
+  .hero-pills{display:grid}
+  .mob-form{background:var(--dk2);border:1px solid var(--bd);border-radius:16px;padding:22px;margin-top:24px}
+  .trust-i{flex-direction:column;align-items:stretch}
+  .ti{border-right:none;border-bottom:1px solid var(--bd)}
+  .ti:last-child{border-bottom:none}
+  .cg,.hg,.pg2{grid-template-columns:1fr}
+  .cc-act{grid-template-columns:1fr}
+  .wg{grid-template-columns:1fr}
+  .wc{display:block}
+  .cl{grid-template-columns:1fr}
+  .csb{display:none}
+  .ctabs-m{display:flex}
+  .cpn{padding:22px}
+  .pg{grid-template-columns:1fr}
+  .cert-l{grid-template-columns:1fr}
+  .cert-l .cert-txt{order:1}.cert-l .cert-vis{order:2}
+  .tg,.ig{grid-template-columns:1fr}
+  .ic{flex-direction:column}
+  .fg{grid-template-columns:1fr;gap:28px}
+  .fbot{flex-direction:column;text-align:center}
+  .ctab2{padding:64px 20px}
+  .ctab2-btns{flex-direction:column;align-items:center}
+  .hero-ctas .btn{font-size:14px;padding:12px 18px}
+}
+</style>
+</head>
+<body>
+
+<!-- 01 NAV -->
+<nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-i">
+    <a class="nav-logo" href="#" aria-label="AccioJob home">
+      <div class="nav-lm" aria-hidden="true">A</div>
+      <span class="nav-lt">AccioJob</span>
+    </a>
+    <div class="nav-lnk" role="list">
+      <a href="#courses" role="listitem">Overview</a>
+      <a href="#curriculum" role="listitem">Curriculum</a>
+      <a href="#projects" role="listitem">Projects</a>
+      <a href="#pricing" role="listitem">Pricing</a>
+      <a href="#faq" role="listitem">FAQs</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#hero-form" class="btn bp">Book Free Demo</a>
+    </div>
+    <button class="ham" id="ham" aria-label="Open menu" aria-expanded="false" aria-controls="mob-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mob-menu" id="mob-menu" role="dialog" aria-label="Mobile navigation">
+  <a href="#courses" class="mob-link">Overview</a>
+  <a href="#curriculum" class="mob-link">Curriculum</a>
+  <a href="#projects" class="mob-link">Projects</a>
+  <a href="#pricing" class="mob-link">Pricing</a>
+  <a href="#faq" class="mob-link">FAQs</a>
+  <a href="#hero-form" class="btn bp">Book a Free Demo Class</a>
+</div>
+
+<main>
+<!-- 02 HERO -->
+<section class="hero gtx" id="overview" aria-label="Hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-i">
+    <div class="hero-left">
+      <div class="hero-bdg ah d1">
+        <span class="badge bdk">🏆 LinkedIn Top 20 Startup 2023</span>
+        <span class="badge bdk">Y Combinator Backed</span>
+        <span class="badge bdk">IIT Delhi Alumni Founded</span>
+        <span class="badge bgn"><span class="pdot" aria-hidden="true"></span>Batch Starting Soon</span>
+      </div>
+      <h1 class="hero-h1 ah d2">AI Engineering Course Online with <em>LLMs, Agents</em> &amp; Placement Prep</h1>
+      <p class="hero-sub ah d3">Build real AI products — not just prompts. Live online classes covering LLMs, RAG pipelines, and AI agents, with placement support built in.</p>
+      <div class="hero-ctas ah d4">
+        <a href="#hero-form" class="btn bp">Book a Free Demo Class</a>
+        <a href="#curriculum" class="btn bg">Download Curriculum</a>
+      </div>
+      <!-- Mobile stat pills -->
+      <div class="hero-pills ah d5" aria-label="Key stats">
+        <div class="hpill"><div class="hpn">2,000+</div><div class="hpl">Students Placed</div></div>
+        <div class="hpill"><div class="hpn">41 LPA</div><div class="hpl">Highest Salary</div></div>
+        <div class="hpill"><div class="hpn">500+</div><div class="hpl">Partner Companies</div></div>
+        <div class="hpill"><div class="hpn">7.4 LPA</div><div class="hpl">Average Salary</div></div>
+      </div>
+      <!-- Mobile form -->
+      <div class="mob-form" id="mob-form">
+        <div class="ftitle">Get Free Demo + Curriculum</div>
+        <form class="lf" id="lead-form-mob" novalidate>
+          <div><label class="fl" for="name-m">Full Name</label><input class="fi" type="text" id="name-m" placeholder="Rahul Sharma" autocomplete="name" required></div>
+          <div><label class="fl" for="phone-m">Phone Number</label><input class="fi" type="tel" id="phone-m" placeholder="+91 98765 43210" autocomplete="tel" required></div>
+          <div><label class="fl" for="degree-m">Degree</label>
+            <select class="fs" id="degree-m" required>
+              <option value="" disabled selected>Select your degree</option>
+              <option>B.Tech / BE</option><option>BCA</option><option>BSc (CS/IT)</option>
+              <option>BSc (Other)</option><option>MCA</option><option>M.Tech / ME</option>
+              <option>MBA</option><option>BBA</option><option>Diploma</option><option>Other</option>
+            </select>
+          </div>
+          <div><label class="fl" for="state-m">State</label>
+            <select class="fs" id="state-m" required>
+              <option value="" disabled selected>Select your state</option>
+              <option>Andhra Pradesh</option><option>Assam</option><option>Bihar</option>
+              <option>Chandigarh</option><option>Chhattisgarh</option><option>Delhi</option>
+              <option>Goa</option><option>Gujarat</option><option>Haryana</option>
+              <option>Himachal Pradesh</option><option>Jharkhand</option><option>Karnataka</option>
+              <option>Kerala</option><option>Madhya Pradesh</option><option>Maharashtra</option>
+              <option>Manipur</option><option>Meghalaya</option><option>Odisha</option>
+              <option>Punjab</option><option>Rajasthan</option><option>Tamil Nadu</option>
+              <option>Telangana</option><option>Uttar Pradesh</option><option>Uttarakhand</option>
+              <option>West Bengal</option><option>Other</option>
+            </select>
+          </div>
+          <button type="submit" class="fsub">Get Free Demo Class →</button>
+          <p class="fprv">No spam. Your data is safe with us.</p>
+        </form>
+      </div>
+    </div>
+    <!-- Desktop form card -->
+    <div class="hfc ah d5" id="hero-form">
+      <div class="hsg" aria-label="Programme stats">
+        <div class="hsi"><div class="hsn">2,000+</div><div class="hsl">Students Placed</div></div>
+        <div class="hsi"><div class="hsn">41 LPA</div><div class="hsl">Highest Salary</div></div>
+        <div class="hsi"><div class="hsn">500+</div><div class="hsl">Partner Companies</div></div>
+        <div class="hsi"><div class="hsn">7.4 LPA</div><div class="hsl">Average Salary</div></div>
+      </div>
+      <div class="hnb" aria-label="Next batch info">
+        <span class="hnbl">Next Batch</span>
+        <span class="hnbd">June 15, 2026</span>
+      </div>
+      <div class="ftitle">Book Your Free Demo</div>
+      <form class="lf" id="lead-form" novalidate>
+        <div><label class="fl" for="name">Full Name</label><input class="fi" type="text" id="name" placeholder="Rahul Sharma" autocomplete="name" required></div>
+        <div><label class="fl" for="phone">Phone Number</label><input class="fi" type="tel" id="phone" placeholder="+91 98765 43210" autocomplete="tel" required></div>
+        <div><label class="fl" for="degree">Degree</label>
+          <select class="fs" id="degree" required>
+            <option value="" disabled selected>Select your degree</option>
+            <option>B.Tech / BE</option><option>BCA</option><option>BSc (CS/IT)</option>
+            <option>BSc (Other)</option><option>MCA</option><option>M.Tech / ME</option>
+            <option>MBA</option><option>BBA</option><option>Diploma</option><option>Other</option>
+          </select>
+        </div>
+        <div><label class="fl" for="state">State</label>
+          <select class="fs" id="state" required>
+            <option value="" disabled selected>Select your state</option>
+            <option>Andhra Pradesh</option><option>Assam</option><option>Bihar</option>
+            <option>Chandigarh</option><option>Chhattisgarh</option><option>Delhi</option>
+            <option>Goa</option><option>Gujarat</option><option>Haryana</option>
+            <option>Himachal Pradesh</option><option>Jharkhand</option><option>Karnataka</option>
+            <option>Kerala</option><option>Madhya Pradesh</option><option>Maharashtra</option>
+            <option>Manipur</option><option>Meghalaya</option><option>Odisha</option>
+            <option>Punjab</option><option>Rajasthan</option><option>Tamil Nadu</option>
+            <option>Telangana</option><option>Uttar Pradesh</option><option>Uttarakhand</option>
+            <option>West Bengal</option><option>Other</option>
+          </select>
+        </div>
+        <button type="submit" class="fsub">Get Free Demo Class →</button>
+        <p class="fprv">No spam. Your data is safe with us.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- 03 TRUST BAR -->
+<section class="trust" aria-label="Trust signals">
+  <div class="trust-i">
+    <div class="ti">
+      <div class="tic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 3h18v4H3zm0 7h18v4H3zm0 7h18v4H3z"/></svg></div>
+      <div><div class="tiv">+83% YoY</div><div class="tid">AI Engineering Search Demand</div></div>
+    </div>
+    <div class="ti">
+      <div class="tic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/></svg></div>
+      <div><div class="tiv">Skill India Certified</div><div class="tid">Medhavi Skills University</div></div>
+    </div>
+    <div class="ti">
+      <div class="tic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2" fill="none" stroke="#FF5C00" stroke-width="2" stroke-linecap="round"/></svg></div>
+      <div><div class="tiv">8-Month Programme</div><div class="tid">Live + Recorded Classes</div></div>
+    </div>
+    <div class="ti">
+      <div class="tic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+      <div><div class="tiv">500+ Hiring Partners</div><div class="tid">Across India</div></div>
+    </div>
+    <div class="ti">
+      <div class="tic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/></svg></div>
+      <div><div class="tiv">4.8 / 5 Rating</div><div class="tid">From 2,000+ Learners</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 COURSE CARDS -->
+<section class="courses sp" id="courses" aria-label="Course programmes">
+  <div class="w">
+    <div class="lbl">Programmes</div>
+    <h2>AI Engineering Course Online — Overview</h2>
+    <div class="cg">
+      <!-- Java Card -->
+      <div class="cc ft rv rd1">
+        <div class="cc-top">
+          <span class="badge bpop">Most Popular</span>
+          <span class="cc-dur">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#64748B"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round"/></svg>
+            8 Months
+          </span>
+        </div>
+        <div class="cc-title">AI Engineering + Java Full Stack Developer</div>
+        <div class="cc-sub">Online Course</div>
+        <p class="cc-desc">Master full-stack Java development with a dedicated AI engineering layer. You will build LLM-powered backends, connect LLMs to databases via RAG, and deploy AI-enabled APIs on AWS.</p>
+        <div class="cc-tags">
+          <span class="tag tth">Java</span><span class="tag tth">Spring Boot</span><span class="tag tth">MySQL</span><span class="tag tth">React</span><span class="tag tth">AWS</span>
+          <span class="tag tai">LangChain</span><span class="tag tai">OpenAI API</span><span class="tag tai">LlamaIndex</span><span class="tag tai">LLMs</span>
+        </div>
+        <div class="cc-stats">
+          <div class="css-i"><div class="css-n">19</div><div class="css-l">AI Projects</div></div>
+          <div class="css-i"><div class="css-n">12+</div><div class="css-l">Mock Sessions</div></div>
+          <div class="css-i"><div class="css-n">8</div><div class="css-l">AI Units</div></div>
+        </div>
+        <div class="cc-act">
+          <a href="#hero-form" class="btn bp">Apply Now</a>
+          <a href="#curriculum" class="btn" style="background:var(--ow);color:var(--dk);border:1.5px solid var(--bl);">Download Brochure</a>
+        </div>
+      </div>
+      <!-- MERN Card -->
+      <div class="cc rv rd2">
+        <div class="cc-top">
+          <span class="badge bsch">Scholarship Available</span>
+          <span class="cc-dur">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#64748B"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round"/></svg>
+            8 Months
+          </span>
+        </div>
+        <div class="cc-title">AI Engineering + MERN Full Stack Developer</div>
+        <div class="cc-sub">Online Course</div>
+        <p class="cc-desc">Build AI-native web applications on the MERN stack. Learn to embed LLMs inside Node.js services, create vector-search features with Pinecone, and ship complete AI web development projects.</p>
+        <div class="cc-tags">
+          <span class="tag tth">React</span><span class="tag tth">Node.js</span><span class="tag tth">Express.js</span><span class="tag tth">MongoDB</span><span class="tag tth">Docker</span>
+          <span class="tag tai">LangChain</span><span class="tag tai">OpenAI API</span><span class="tag tai">Hugging Face</span><span class="tag tai">Pinecone</span>
+        </div>
+        <div class="cc-stats">
+          <div class="css-i"><div class="css-n">19</div><div class="css-l">AI Projects</div></div>
+          <div class="css-i"><div class="css-n">12+</div><div class="css-l">Mock Sessions</div></div>
+          <div class="css-i"><div class="css-n">8</div><div class="css-l">AI Units</div></div>
+        </div>
+        <div class="cc-act">
+          <a href="#hero-form" class="btn bp">Apply Now</a>
+          <a href="#curriculum" class="btn" style="background:var(--ow);color:var(--dk);border:1.5px solid var(--bl);">Download Brochure</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 WHY AI ENGINEERING NOW -->
+<section class="why sp gtx" id="why" aria-label="Why AI Engineering">
+  <div class="w" style="position:relative;z-index:2">
+    <div class="lbl" style="color:var(--ac)">Why This Matters Now</div>
+    <h2 style="color:#fff">Why Learn AI Engineering in 2025–26?</h2>
+    <p class="why-intro">The demand for professionals who can build AI-powered applications — not just use AI tools — has grown faster than almost any engineering skill in the last two years. Companies need engineers who combine software development with the ability to architect, integrate, and deploy AI systems at scale.</p>
+    <div class="wg">
+      <div class="wc rv rd1">
+        <div><div class="ws">+83%</div></div>
+        <div>
+          <div class="wt">AI Engineering Search Demand YoY</div>
+          <p class="wd">The keyword <em>ai engineering course</em> has grown 83% year-over-year in India. AI engineer certification searches are up 127%. The market is signalling exactly what employers need.</p>
+        </div>
+      </div>
+      <div class="wc rv rd2">
+        <div><div class="ws">+300%</div></div>
+        <div>
+          <div class="wt">AI Engineer Job Postings Since 2023</div>
+          <p class="wd">Millions of people use ChatGPT. Only a fraction can build a production-grade RAG system or an autonomous AI agent. This ai programming course closes that gap.</p>
+        </div>
+      </div>
+      <div class="wc rv rd3">
+        <div><div class="ws">41 LPA</div></div>
+        <div>
+          <div class="wt">Highest AccioJob Placement</div>
+          <p class="wd">Our graduates land roles at AI-first companies and traditional tech firms building AI products. Average: 7.4 LPA. With placement support baked into the fee, your next role is the goal from day one.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 HOW IT WORKS -->
+<section class="how sp" id="how" aria-label="How online learning works">
+  <div class="w">
+    <div class="lbl">Learning Experience</div>
+    <h2>How This Online AI Engineering Course Works</h2>
+    <div class="hg">
+      <div class="hc rv rd1">
+        <div class="hi" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <div class="hm"><div class="ht">Live Online Classes + Recorded Access</div><span class="hb2">4.7 / 5</span></div>
+        <p class="hdesc">Every session is live with your cohort — ask questions in real time, work through AI coding problems together. All sessions are recorded so you can revisit complex LLM concepts, RAG architectures, or agent frameworks at your own pace.</p>
+      </div>
+      <div class="hc rv rd2">
+        <div class="hi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <div class="hm"><div class="ht">1-on-1 Mentorship from Practising AI Engineers</div><span class="hb2">4.9 / 5</span></div>
+        <p class="hdesc">Your mentors have shipped LLM-powered products in production. They debug your RAG pipelines, review your prompt chains, and help you design AI systems that work beyond the notebook. Doubt-clearing happens in class and in dedicated mentor sessions.</p>
+      </div>
+      <div class="hc rv rd3">
+        <div class="hi" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+        <div class="hm"><div class="ht">Build Real AI Projects for Your Portfolio</div><span class="hb2">19 Projects</span></div>
+        <p class="hdesc">Learning AI programming means building things. You will complete 19 AI-integrated projects — from a simple prompt engineering exercise to a multi-agent research system. Each project is a portfolio piece designed to answer: <em>Show me something you built with AI.</em></p>
+      </div>
+      <div class="hc rv rd4">
+        <div class="hi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M9 9a3 3 0 0 1 6 0c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></div>
+        <div class="hm"><div class="ht">AI-Role Mock Interviews + Assessments</div><span class="hb2">12+ Sessions</span></div>
+        <p class="hdesc">Technical interviews for AI engineering roles test LLM architecture decisions, system design for AI applications, coding with AI APIs, and ML fundamentals. Our 12+ mock sessions simulate exactly these formats until the interview feels familiar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 CURRICULUM -->
+<section class="curr sp" id="curriculum" aria-label="Course curriculum">
+  <div class="w">
+    <div class="lbl">What You Will Study</div>
+    <h2>AI Engineering Course Online — Curriculum</h2>
+    <p class="curr-intro">8 progressive units — from programming fundamentals to production-grade AI engineering. Both Java and MERN tracks follow the same AI engineering layer.</p>
+    <!-- Mobile tabs -->
+    <div class="ctabs-m" id="ctabs-m" role="tablist" aria-label="Curriculum units"></div>
+    <div class="cl">
+      <!-- Desktop sidebar -->
+      <div class="csb" id="csb" role="tablist" aria-label="Curriculum units"></div>
+      <!-- Panel -->
+      <div id="cpanel"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 PROJECTS -->
+<section class="proj sp" id="projects" aria-label="AI projects showcase">
+  <div class="w">
+    <div class="lbl">Build Real Things</div>
+    <h2>What You Will Build in This AI Engineering Course Online</h2>
+    <p class="proj-intro">Every project in this AI coding course ships as a working product. Here are 6 highlights from the 19-project portfolio.</p>
+    <div class="pg">
+      <div class="pc rv rd1">
+        <div class="pt"><div class="pico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a9 9 0 0 1 9 9c0 4.97-4.03 9-9 9S3 15.97 3 11a9 9 0 0 1 9-9z"/><path d="M12 8v4l3 3" fill="none" stroke="#FF5C00" stroke-width="2" stroke-linecap="round"/></svg></div><div class="pnm">AI Voice-Controlled Task Manager</div></div>
+        <div class="pb"><div class="ptags"><span class="tag tai">OpenAI Whisper</span><span class="tag tai">GPT-4</span><span class="tag tai">Function Calling</span></div><p class="pdesc">A task management app where users add, update, and query tasks using voice. The LLM parses intent, extracts structured data, and writes to a database — no UI clicks required.</p></div>
+      </div>
+      <div class="pc rv rd2">
+        <div class="pt"><div class="pico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><div class="pnm">RAG Knowledge Base — Enterprise Q&amp;A</div></div>
+        <div class="pb"><div class="ptags"><span class="tag tai">LangChain</span><span class="tag tai">Pinecone</span><span class="tag tai">GPT-4</span><span class="tag tai">RAG</span></div><p class="pdesc">Upload PDFs and documents, embed them into a vector store, and ask natural language questions. The system retrieves relevant chunks and synthesises accurate answers with citations.</p></div>
+      </div>
+      <div class="pc rv rd3">
+        <div class="pt"><div class="pico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div><div class="pnm">Autonomous AI Research Agent</div></div>
+        <div class="pb"><div class="ptags"><span class="tag tai">LangChain Agents</span><span class="tag tai">ReAct</span><span class="tag tai">GPT-4</span><span class="tag tai">Tool Use</span></div><p class="pdesc">An agent that takes a research question, plans its own sub-tasks, searches the web, reads sources, and produces a structured research brief — with zero human intervention.</p></div>
+      </div>
+      <div class="pc rv rd1">
+        <div class="pt"><div class="pico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div><div class="pnm">AI-Powered E-Commerce Search</div></div>
+        <div class="pb"><div class="ptags"><span class="tag tai">FAISS</span><span class="tag tai">Hugging Face</span><span class="tag tai">Semantic Search</span></div><p class="pdesc">Semantic product search that understands <em>comfortable running shoes for flat feet</em> without exact keyword matches. A real AI web development project with direct business impact.</p></div>
+      </div>
+      <div class="pc rv rd2">
+        <div class="pt"><div class="pico" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div><div class="pnm">LLM-Powered Code Review Assistant</div></div>
+        <div class="pb"><div class="ptags"><span class="tag tai">OpenAI API</span><span class="tag tai">GitHub API</span><span class="tag tai">Code LLMs</span></div><p class="pdesc">A tool that automatically reviews pull requests, flags issues, suggests improvements, and explains code changes in plain English using structured prompting and streaming APIs.</p></div>
+      </div>
+      <div class="pc rv rd3">
+        <div class="pt"><div class="pico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="pnm">AI Customer Support Agent with Memory</div></div>
+        <div class="pb"><div class="ptags"><span class="tag tai">LangChain</span><span class="tag tai">Memory</span><span class="tag tai">GPT-4</span><span class="tag tai">ConversationAI</span></div><p class="pdesc">A support chatbot that remembers conversation history, escalates to humans when confidence is low, and learns from feedback — production-pattern design throughout.</p></div>
+      </div>
+    </div>
+    <div class="pm"><a href="#curriculum">View All 19 Projects →</a></div>
+  </div>
+</section>
+
+<!-- 09 CERTIFICATE -->
+<section class="cert sp" id="certificate" aria-label="Certificate and certification">
+  <div class="w">
+    <div class="cert-l">
+      <div class="cert-txt">
+        <div class="lbl">Certification</div>
+        <h2>AI Engineer Certificate &amp; Certification on Completion</h2>
+        <p class="cert-body">Every graduate of AccioJob's AI engineering course online receives a nationally recognised certificate through AccioJob's partnership with Skill India – Medhavi Skills University, authenticated on the Skill India Portal. As AI engineer certification searches grow 127% year-over-year, having a verifiable credential matters for your LinkedIn profile, resume, and interview conversations. The certificate can be shared as a verified URL and as a PDF, recognised across 500+ AccioJob hiring partner companies.</p>
+        <div class="cert-hl">
+          <div class="ch rv rd1">
+            <div class="chi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div><div class="cht">Nationally Recognised</div><p class="chd">Skill India – Medhavi Skills University + Skill India Portal verification — accepted by employers across India.</p></div>
+          </div>
+          <div class="ch rv rd2">
+            <div class="chi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg></div>
+            <div><div class="cht">Employer-Trusted</div><p class="chd">Recognised by 500+ partner companies including F5 Networks, Infogain, Synopsys, JIO, and more.</p></div>
+          </div>
+          <div class="ch rv rd3">
+            <div class="chi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+            <div><div class="cht">Lifetime Certificate Access</div><p class="chd">Your certificate is yours permanently — verifiable online by any employer or recruiter, shareable on LinkedIn.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="cert-vis rv">
+        <div class="mc">
+          <div class="mc-i">
+            <div class="mc-lr">
+              <div class="mc-lb" aria-hidden="true">A</div>
+              <span class="mc-ln">AccioJob</span>
+            </div>
+            <div class="mc-pres">Certificate of Completion</div>
+            <div class="mc-cert">This certifies that</div>
+            <div class="mc-name">Priya Sharma</div>
+            <div class="mc-cname">AI Engineering + Java Full Stack Developer · Online Course</div>
+            <div class="mc-div"></div>
+            <div class="mc-seals">
+              <div class="mcs"><div class="mcs-i">AJ</div><div class="mcs-l">AccioJob Certified</div></div>
+              <div class="mcs"><div class="mcs-i">SI</div><div class="mcs-l">Skill India Partner</div></div>
+              <div class="mcs"><div class="mcs-i">MS</div><div class="mcs-l">Medhavi Skills Univ.</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 TESTIMONIALS -->
+<section class="test sp" id="testimonials" aria-label="Student testimonials">
+  <div class="w">
+    <div class="lbl">Student Stories</div>
+    <h2>What Our Graduates Say</h2>
+    <div class="tg">
+      <div class="tc rv rd1">
+        <p class="tq">The AI Engineering unit is what separated me in every interview. I could walk through a RAG pipeline on a whiteboard — not just talk about it. That difference landed me at Amazon.</p>
+        <div class="tf">
+          <div class="tav" aria-hidden="true">AM</div>
+          <div class="tin"><div class="tnme">Arjun Mehta</div><div class="trole">SDE-2 · Amazon</div></div>
+          <span class="tsal">22 LPA</span>
+        </div>
+      </div>
+      <div class="tc rv rd2">
+        <p class="tq">I came from a non-CS background. The placement team worked with me for three months. AccioJob doesn't disappear after you finish the course — they actually give a damn about where you land.</p>
+        <div class="tf">
+          <div class="tav" style="background:#7C3AED" aria-hidden="true">PN</div>
+          <div class="tin"><div class="tnme">Priya Nair</div><div class="trole">AI Engineer · Razorpay</div></div>
+          <span class="tsal">18 LPA</span>
+        </div>
+      </div>
+      <div class="tc rv rd3">
+        <p class="tq">41 LPA highest, 7.4 LPA average — I was a complete beginner when I started. My package was 16 LPA. These numbers are real. The AI projects portfolio is what makes the difference.</p>
+        <div class="tf">
+          <div class="tav" style="background:#0F766E" aria-hidden="true">RK</div>
+          <div class="tin"><div class="tnme">Rohit Kumar</div><div class="trole">Backend Engineer · Flipkart</div></div>
+          <span class="tsal">16 LPA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 INSTRUCTORS -->
+<section class="instr sp" id="instructors" aria-label="Instructors">
+  <div class="w">
+    <div class="lbl">Your Mentors</div>
+    <h2>Learn from Engineers Who've Shipped AI at Scale</h2>
+    <div class="ig">
+      <div class="ic rv rd1">
+        <div class="iav" aria-hidden="true">AS</div>
+        <div>
+          <div class="inm">Ankit Singh</div>
+          <div class="itti">Lead Instructor · AI Engineer</div>
+          <p class="ib">IIT Delhi alumnus and former SDE-3 at Google. 8+ years building large-scale distributed systems. Specialises in LLM integration, RAG pipeline architecture, and full-stack engineering. Teaches Units 5–8.</p>
+          <div class="itags"><span class="tag tth">IIT Delhi</span><span class="tag tth">Google</span><span class="tag tai">LLMs</span><span class="tag tai">RAG</span></div>
+        </div>
+      </div>
+      <div class="ic rv rd2">
+        <div class="iav" style="background:linear-gradient(135deg,#7C3AED,#A855F7)" aria-hidden="true">RK</div>
+        <div>
+          <div class="inm">Dr. Riya Kapoor</div>
+          <div class="itti">AI Engineering Lead</div>
+          <p class="ib">IIT Bombay + ex-Microsoft Research. PhD in NLP. Led development of production RAG systems serving millions of queries. Teaches AI agents, LLM architectures, and fine-tuning in Unit 8.</p>
+          <div class="itags"><span class="tag tth">IIT Bombay</span><span class="tag tth">Microsoft Research</span><span class="tag tai">NLP</span><span class="tag tai">RAG Systems</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 PRICING -->
+<section class="pricing sp gtx" id="pricing" aria-label="Pricing">
+  <div class="w" style="position:relative;z-index:2">
+    <div class="lbl" style="color:var(--ac)">Investment</div>
+    <h2 style="color:#fff">Transparent Pricing. No Hidden Costs.</h2>
+    <p class="psub">Same price for both tracks — choose based on your stack preference.</p>
+    <div class="pg2">
+      <div class="prc ftp rv rd1">
+        <div class="ptrack">Java Track</div>
+        <div class="ptitle2">AI Engineering + Java Full Stack Developer</div>
+        <div class="por">₹1,00,000</div>
+        <div class="pcur">₹75,000 <span>total</span></div>
+        <div class="pemi">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#22C55E"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01" fill="none" stroke="#22C55E" stroke-width="2"/></svg>
+          ₹6,250 / month · 12-month no-cost EMI
+        </div>
+        <div class="pdiv"></div>
+        <div class="pfl">
+          <div class="pfi"><div class="pck"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>8-month live online programme</div>
+          <div class="pfi"><div class="pck"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>Java Full Stack + AI Engineering modules</div>
+          <div class="pfi"><div class="pck"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>19 real-world AI projects</div>
+          <div class="pfi"><div class="pck"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>12+ AI-role mock interview sessions</div>
+          <div class="pfi"><div class="pck"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>Skill India – Medhavi Skills University certification</div>
+          <div class="pfi"><div class="pck"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>Access to 500+ hiring partner network</div>
+        </div>
+        <a href="#hero-form" class="btn bp bfull">Apply Now</a>
+      </div>
+      <div class="prc rv rd2">
+        <div class="ptrack">MERN Track</div>
+        <div class="ptitle2">AI Engineering + MERN Full Stack Developer</div>
+        <div class="por">₹1,00,000</div>
+        <div class="pcur">₹75,000 <span>total</span></div>
+        <div class="pemi">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#22C55E"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01" fill="none" stroke="#22C55E" stroke-width="2"/></svg>
+          ₹6,250 / month · 12-month no-cost EMI
+        </div>
+        <div class="pdiv"></div>
+        <div class="pfl">
+          <div class="pfi"><div class="pck"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>8-month live online programme</div>
+          <div class="pfi"><div class="pck"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>MERN Full Stack + AI Engineering modules</div>
+          <div class="pfi"><div class="pck"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>19 real-world AI projects</div>
+          <div class="pfi"><div class="pck"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>12+ AI-role mock interview sessions</div>
+          <div class="pfi"><div class="pck"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>Skill India – Medhavi Skills University certification</div>
+          <div class="pfi"><div class="pck"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>Scholarship available — up to ₹15,000 off</div>
+        </div>
+        <a href="#hero-form" class="btn bp bfull">Apply Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 FAQ -->
+<section class="faq sp" id="faq" aria-label="Frequently asked questions">
+  <div class="w">
+    <div class="lbl">FAQs</div>
+    <h2>Frequently Asked Questions</h2>
+    <div class="fl2">
+      <div class="fi2" id="faq-1">
+        <button class="ftog" aria-expanded="false" aria-controls="fa-1" id="ft-1">
+          <span class="fq">What is an AI engineering course online — and how is it different from a regular coding course?</span>
+          <span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="fa" id="fa-1" role="region" aria-labelledby="ft-1">
+          <div class="fa-i">An AI engineering course online teaches you to design, build, and deploy AI-powered applications using LLMs, machine learning tools, and modern software frameworks. Unlike a data science course, it focuses on integrating AI into real products — building RAG pipelines, AI agents, LLM-powered APIs, and full-stack AI applications. AccioJob's programme combines live online classes, 19 real AI projects using LangChain, OpenAI API, and Pinecone, and end-to-end placement support. It is certified by Skill India – Medhavi Skills University.</div>
+        </div>
+      </div>
+      <div class="fi2" id="faq-2">
+        <button class="ftog" aria-expanded="false" aria-controls="fa-2" id="ft-2">
+          <span class="fq">Who is this AI engineering course online designed for?</span>
+          <span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="fa" id="fa-2" role="region" aria-labelledby="ft-2">
+          <div class="fa-i">This course is designed for three types of learners: (1) fresh engineering graduates who want to enter the workforce as AI engineers rather than generic software developers, (2) working software engineers with 1–3 years of experience who want to add AI capabilities and unlock higher-paying roles, and (3) career switchers from non-CS backgrounds who are serious about learning AI programming from scratch. Basic familiarity with any programming language is helpful but not required — the curriculum starts from fundamentals.</div>
+        </div>
+      </div>
+      <div class="fi2" id="faq-3">
+        <button class="ftog" aria-expanded="false" aria-controls="fa-3" id="ft-3">
+          <span class="fq">What AI tools and technologies will I actually learn and use?</span>
+          <span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="fa" id="fa-3" role="region" aria-labelledby="ft-3">
+          <div class="fa-i">You will learn OpenAI API (GPT-4, GPT-4 Vision, Whisper), LangChain, LlamaIndex, Hugging Face Transformers, Pinecone and FAISS for vector databases, RAG pipeline design, AI agents with the ReAct framework, advanced prompt engineering, and supervised fine-tuning with LoRA/PEFT. The full tech stack also includes Docker for containerising AI services and AWS for deployment. Every tool is used in a real project — you graduate with a deployed portfolio of 19 AI projects.</div>
+        </div>
+      </div>
+      <div class="fi2" id="faq-4">
+        <button class="ftog" aria-expanded="false" aria-controls="fa-4" id="ft-4">
+          <span class="fq">How are live online classes structured, and what if I miss a session?</span>
+          <span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="fa" id="fa-4" role="region" aria-labelledby="ft-4">
+          <div class="fa-i">Live classes run on weekday evenings and weekends to accommodate both students and working professionals. Every session is recorded and accessible for 6 months after the class. You also get dedicated 1-on-1 mentor sessions with practising AI engineers for doubt resolution and project reviews. The programme is structured so no one falls behind due to a missed class — the recorded library is always there.</div>
+        </div>
+      </div>
+      <div class="fi2" id="faq-5">
+        <button class="ftog" aria-expanded="false" aria-controls="fa-5" id="ft-5">
+          <span class="fq">Does AccioJob provide placement support for AI engineering roles specifically?</span>
+          <span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="fa" id="fa-5" role="region" aria-labelledby="ft-5">
+          <div class="fa-i">Yes — placement support is built into the programme, not an optional add-on. AccioJob works with 500+ companies that hire AI engineers, full-stack developers, and ML engineers. Preparation includes AI system design mock interviews, LLM API coding rounds, prompt engineering assessments, and project presentation coaching. Our highest placement is 41 LPA and average is 7.4 LPA. Your placement support begins from day one and continues until you are placed.</div>
+        </div>
+      </div>
+      <div class="fi2" id="faq-6">
+        <button class="ftog" aria-expanded="false" aria-controls="fa-6" id="ft-6">
+          <span class="fq">What is the fee for the AI engineering course online, and is EMI available?</span>
+          <span class="fic" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </button>
+        <div class="fa" id="fa-6" role="region" aria-labelledby="ft-6">
+          <div class="fa-i">AccioJob's AI engineering course online starts as low as ₹6,250 per month. The total programme fee is ₹75,000 (original price ₹1,00,000) with scholarships available up to ₹15,000. A 12-month no-cost EMI option is available, making the effective monthly outlay ₹6,250 with zero interest. The fee includes lifetime access to course materials, all mentor sessions, placement support, and the AI Engineer Certification from Skill India – Medhavi Skills University.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 14 CTA BANNER -->
+<section class="ctab2" aria-label="Call to action">
+  <div class="ctab2-i rv">
+    <h2>Stop Prompting. Start Engineering.</h2>
+    <p class="ctab2-sub">Build real AI products with LLMs, RAG, and agents — next batch starting soon.</p>
+    <div class="ctab2-btns">
+      <a href="#hero-form" class="btn bw">Book a Free Demo Class</a>
+      <a href="#curriculum" class="btn bwo">Download Curriculum</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- 15 FOOTER -->
+<footer class="footer" aria-label="Site footer">
+  <div class="w">
+    <div class="fg">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px">
+          <div class="mc-lb" style="width:32px;height:32px;font-size:13px">A</div>
+          <span style="font-family:var(--fd);font-size:17px;font-weight:800;color:#fff">AccioJob</span>
+        </div>
+        <p class="fbrand">AccioJob is a Y Combinator-backed edtech built by IIT Delhi alumni. We train engineers to be job-ready, not just certificate-ready.</p>
+        <div class="fsoc">
+          <a href="#" class="fsl" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" class="fsl" aria-label="Twitter / X"><svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+          <a href="#" class="fsl" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#0A0A0F"/></svg></a>
+          <a href="#" class="fsl" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="#0A0A0F"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="#0A0A0F" stroke-width="2"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <div class="fc-title">Programmes</div>
+        <div class="flinks">
+          <a href="#courses" class="flink">Java Full Stack + AI</a>
+          <a href="#courses" class="flink">MERN Full Stack + AI</a>
+          <a href="#curriculum" class="flink">AI Engineering Course</a>
+          <a href="#courses" class="flink">View All Courses</a>
+        </div>
+      </div>
+      <div>
+        <div class="fc-title">Company</div>
+        <div class="flinks">
+          <a href="#" class="flink">About AccioJob</a>
+          <a href="#" class="flink">Careers</a>
+          <a href="#" class="flink">Blog</a>
+          <a href="#" class="flink">Press</a>
+          <a href="#" class="flink">Contact Us</a>
+        </div>
+      </div>
+      <div>
+        <div class="fc-title">Contact</div>
+        <div class="fcon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>hello@acciojob.com</div>
+        <div class="fcon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+91 99999 12345</div>
+        <div class="fcon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Sector 44, Gurugram, Haryana 122003</div>
+      </div>
+    </div>
+    <div class="fbot">
+      <span class="fcop">© 2026 AccioJob. All rights reserved.</span>
+      <span class="fcop">Last updated: May 2026 · AccioJob Curriculum Team</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── Curriculum Data ──
+const units=[
+  {num:"01",name:"Programming Foundations",ai:false,
+   topics:[
+     {n:"Java Basics · Patterns & Functions",s:"Syntax, control flow, and function design"},
+     {n:"Data Structures",s:"Arrays, strings, and linked lists in depth"},
+     {n:"Time & Space Complexity",s:"Big-O analysis for every algorithm"},
+     {n:"Recursion & Backtracking",s:"Solving problems the elegant way"},
+     {n:"Problem Solving Practice",s:"LeetCode-style exercises, daily challenges"}
+   ],
+   callout:"Introduction to AI pair-programming with GitHub Copilot and code-generation LLMs — you'll use AI tooling from week one."},
+  {num:"02",name:"DSA for AI Engineers",ai:false,
+   topics:[
+     {n:"Linked Lists & Recursion",s:"Classic patterns every interviewer tests"},
+     {n:"Object-Oriented Programming",s:"OOP fundamentals and design principles"},
+     {n:"Advanced OOP",s:"Polymorphism, inheritance, abstraction"},
+     {n:"Graph Algorithms",s:"BFS, DFS, Dijkstra, topological sort"},
+     {n:"Backtracking",s:"Constraint satisfaction, N-Queens, permutations"}
+   ],
+   callout:"How graph data structures underpin knowledge graphs used in AI retrieval systems — a direct bridge to Unit 8's RAG architecture."},
+  {num:"03",name:"Core DSA + SQL",ai:false,
+   topics:[
+     {n:"Two-Pointer & Sliding Window",s:"Efficient array and string techniques"},
+     {n:"Prefix Sum & Kadane's Algorithm",s:"Subarray problems at interview speed"},
+     {n:"String Searching",s:"KMP, Z-algorithm, pattern matching"},
+     {n:"Bitwise Operations & Heaps",s:"Priority queues and bit manipulation"},
+     {n:"SQL Fundamentals",s:"Joins, aggregations, window functions"}
+   ],
+   callout:"Vector similarity as a DSA concept — how nearest-neighbour search powers semantic retrieval in Pinecone and FAISS."},
+  {num:"04",name:"Advanced DSA",ai:false,
+   topics:[
+     {n:"Stacks & Queues",s:"Monotonic stacks, deques, sliding window max"},
+     {n:"Hashing",s:"Hash maps, collision resolution, design problems"},
+     {n:"Trees & Binary Search",s:"BST, AVL, segment trees, binary search variants"},
+     {n:"System Design Foundations",s:"Scalability, load balancing, CAP theorem"},
+     {n:"Dynamic Programming",s:"Memoisation, tabulation, classic DP patterns"}
+   ],
+   callout:"Caching and indexing strategies for serving LLM responses at scale — the same principles you use in Redis and vector DB caching layers."},
+  {num:"05",name:"Full-Stack Backend — Java + Spring Boot",ai:false,
+   topics:[
+     {n:"Backend Development Fundamentals",s:"HTTP, REST, request/response lifecycle"},
+     {n:"Spring Framework Core",s:"IoC, dependency injection, Spring Boot setup"},
+     {n:"Advanced API Development",s:"Error handling, versioning, OpenAPI docs"},
+     {n:"Database Management",s:"JDBC, connection pooling, query optimisation"},
+     {n:"Spring Data JPA",s:"ORM, entity relationships, repository pattern"}
+   ],
+   callout:"Building REST endpoints that call OpenAI / Gemini APIs and stream responses to a frontend — this unit is the API backbone of every AI feature you'll ship."},
+  {num:"06",name:"Advanced Spring + AI Backend",ai:false,
+   topics:[
+     {n:"JPA Deep Dive",s:"Complex mappings, lazy loading, N+1 fixes"},
+     {n:"Data Transfer Objects (DTOs)",s:"Clean API contracts and serialisation"},
+     {n:"Integration with Java EE",s:"Servlets, filters, interceptors"},
+     {n:"Advanced API Development",s:"Rate limiting, circuit breakers, async endpoints"},
+     {n:"AI Service Architecture",s:"Wrapping LLM calls in Spring microservices"}
+   ],
+   callout:"Designing Spring Boot microservices that wrap LLM calls with retry logic, rate limiting, and token cost tracking — production-grade AI API design."},
+  {num:"07",name:"Frontend for AI Applications",ai:false,
+   topics:[
+     {n:"Core HTML & CSS",s:"Semantic markup, layouts, responsive design"},
+     {n:"JavaScript — Core, Async, DOM",s:"Promises, async/await, event-driven UI"},
+     {n:"React Fundamentals",s:"Components, hooks, state, props"},
+     {n:"AI-Powered UI Patterns",s:"Skeleton loaders, streaming text, AI suggestions"},
+     {n:"Chat Interfaces with Streaming",s:"Token-by-token rendering, Server-Sent Events"}
+   ],
+   callout:"Building real-time AI chat UIs, streaming token output, and rendering structured LLM responses in React — the frontend skills that make your AI apps feel alive."},
+  {num:"08",name:"AI Engineering Core",ai:true,
+   topics:[
+     {n:"LLMs & Advanced Prompt Engineering",s:"Transformers, tokenisation, zero-shot, chain-of-thought"},
+     {n:"Retrieval-Augmented Generation (RAG)",s:"Chunking, embeddings, Pinecone, FAISS, LangSmith eval"},
+     {n:"AI Agents & Tool Use",s:"LangChain Agents, ReAct, function calling, LangGraph"},
+     {n:"Fine-Tuning & Model Customisation",s:"LoRA, PEFT, Hugging Face, OpenAI fine-tuning"},
+     {n:"AI System Design & Deployment",s:"AWS, Docker, LLM observability, cost management"}
+   ],
+   callout:"This is where everything converges. You'll build a full RAG chatbot, an autonomous agent, and a production AI API — using GPT-4, LangChain, Pinecone, and AWS."}
+];
+
+// ── Build Curriculum ──
+function buildCurriculum(){
+  const sb=document.getElementById('csb');
+  const mb=document.getElementById('ctabs-m');
+  const panel=document.getElementById('cpanel');
+  if(!sb||!mb||!panel)return;
+
+  units.forEach((u,i)=>{
+    // Sidebar tab
+    const t=document.createElement('button');
+    t.className='ctab'+(i===0?' ac':'');
+    t.setAttribute('role','tab');
+    t.setAttribute('aria-selected',i===0?'true':'false');
+    t.setAttribute('aria-controls','cp-'+i);
+    t.setAttribute('id','ct-'+i);
+    t.setAttribute('tabindex',i===0?'0':'-1');
+    t.innerHTML=`<span class="tnum">${u.num}</span><span class="tnm">${u.name}</span>${u.ai?'<span class="taibl">AI Module</span>':''}`;
+    t.addEventListener('click',()=>switchUnit(i));
+    t.addEventListener('keydown',e=>{
+      if(e.key==='ArrowDown'){e.preventDefault();switchUnit(Math.min(i+1,units.length-1));}
+      if(e.key==='ArrowUp'){e.preventDefault();switchUnit(Math.max(i-1,0));}
+    });
+    sb.appendChild(t);
+
+    // Mobile tab (clone)
+    const tm=t.cloneNode(true);
+    tm.addEventListener('click',()=>switchUnit(i));
+    mb.appendChild(tm);
+
+    // Panel
+    const p=document.createElement('div');
+    p.className='cpn'+(i===0?' ac':'');
+    p.id='cp-'+i;
+    p.setAttribute('role','tabpanel');
+    p.setAttribute('aria-labelledby','ct-'+i);
+    p.innerHTML=`
+      <div class="put">${u.ai?'AI-Dedicated Module':'Unit '+u.num}</div>
+      <div class="ptitle">${u.name}</div>
+      <div class="ptopics">${u.topics.map(tp=>`
+        <div class="tp">
+          <div class="tpdot${u.ai?' a':''}"></div>
+          <div><div class="tpn">${tp.n}</div><div class="tps">${tp.s}</div></div>
+        </div>`).join('')}
+      </div>
+      <div class="aical">
+        <div class="aical-l">AI Integration</div>
+        <div class="aical-t">${u.callout}</div>
+      </div>`;
+    panel.appendChild(p);
+  });
+}
+
+function switchUnit(idx){
+  const sb=document.getElementById('csb');
+  const mb=document.getElementById('ctabs-m');
+  const panel=document.getElementById('cpanel');
+  sb.querySelectorAll('.ctab').forEach((t,i)=>{
+    const a=i===idx;
+    t.className='ctab'+(a?' ac':'');
+    t.setAttribute('aria-selected',a);
+    t.setAttribute('tabindex',a?'0':'-1');
+    if(a)t.focus();
+  });
+  mb.querySelectorAll('.ctab').forEach((t,i)=>{
+    const a=i===idx;
+    t.className='ctab'+(a?' ac':'');
+    t.setAttribute('aria-selected',a);
+  });
+  panel.querySelectorAll('.cpn').forEach((p,i)=>{
+    p.className='cpn'+(i===idx?' ac':'');
+  });
+  // Scroll mobile tab into view
+  const mTabs=mb.querySelectorAll('.ctab');
+  if(mTabs[idx])mTabs[idx].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});
+}
+
+// ── Nav scroll ──
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>{
+  nav.classList.toggle('sc',window.scrollY>60);
+},{passive:true});
+
+// ── Mobile menu ──
+const ham=document.getElementById('ham');
+const mobMenu=document.getElementById('mob-menu');
+ham.addEventListener('click',()=>{
+  const op=mobMenu.classList.toggle('op');
+  ham.classList.toggle('op',op);
+  ham.setAttribute('aria-expanded',op);
+});
+mobMenu.querySelectorAll('a').forEach(a=>{
+  a.addEventListener('click',()=>{
+    mobMenu.classList.remove('op');
+    ham.classList.remove('op');
+    ham.setAttribute('aria-expanded','false');
+  });
+});
+
+// ── FAQ Accordion ──
+document.querySelectorAll('.ftog').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const item=btn.closest('.fi2');
+    const ans=btn.nextElementSibling;
+    const isOpen=item.classList.contains('op');
+    // close all
+    document.querySelectorAll('.fi2').forEach(el=>{
+      el.classList.remove('op');
+      el.querySelector('.ftog').setAttribute('aria-expanded','false');
+      el.querySelector('.fa').style.maxHeight='0';
+    });
+    if(!isOpen){
+      item.classList.add('op');
+      btn.setAttribute('aria-expanded','true');
+      ans.style.maxHeight=ans.scrollHeight+'px';
+    }
+  });
+});
+
+// ── Scroll Reveal ──
+const ro=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target);}});
+},{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>ro.observe(el));
+
+// ── Form submit ──
+['lead-form','lead-form-mob'].forEach(id=>{
+  const f=document.getElementById(id);
+  if(f)f.addEventListener('submit',e=>{
+    e.preventDefault();
+    const btn=f.querySelector('.fsub');
+    btn.textContent='✓ Submitted! We\'ll call you soon.';
+    btn.style.background='#22C55E';
+    btn.disabled=true;
+  });
+});
+
+// ── Init ──
+buildCurriculum();
+</script>
+</body>
+</html>
