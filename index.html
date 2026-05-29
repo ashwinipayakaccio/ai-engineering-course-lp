@@ -378,6 +378,80 @@ h3{font-family:var(--fd);font-weight:700;font-size:clamp(18px,2vw,22px);line-hei
 .fbot{padding:20px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .fcop{font-size:13px;color:rgba(255,255,255,.32)}
 
+/* ── CURRICULUM V2 ── */
+.trk-wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:28px 0 18px}
+.trk-tgl{display:inline-flex;position:relative;background:var(--dk2);border:1px solid var(--bd);border-radius:12px;padding:4px}
+.trk-b{position:relative;z-index:2;padding:10px 20px;border-radius:9px;font-size:14px;font-weight:600;color:rgba(255,255,255,.42);transition:color .2s;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:7px;background:none;border:none;font-family:inherit;min-height:44px}
+.trk-b.ac{color:#fff}.trk-b:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.trk-sl{position:absolute;top:4px;height:calc(100% - 8px);background:var(--ac);border-radius:8px;z-index:1;transition:left .25s ease,width .25s ease;pointer-events:none}
+.trk-info{font-size:12px;color:var(--ts)}
+
+.ai-prg{display:flex;align-items:center;margin:0 0 32px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:0 2px 4px}
+.ai-prg::-webkit-scrollbar{display:none}
+.ai-prg-s{display:flex;flex-direction:column;align-items:center;min-width:90px;flex:1}
+.ai-prg-d{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;margin-bottom:6px;border:2px solid;font-family:var(--fd)}
+.ai-prg-lbl{font-size:10.5px;color:var(--tt);font-weight:600;text-align:center;white-space:nowrap}
+.ai-prg-ln{flex:1;height:1px;background:var(--bd);min-width:16px;margin-bottom:22px}
+.lc1{background:rgba(44,91,255,.12);border-color:rgba(44,91,255,.4);color:#6B90FF}
+.lc2{background:rgba(120,87,224,.12);border-color:rgba(120,87,224,.4);color:#A278F5}
+.lc3{background:rgba(233,122,54,.12);border-color:rgba(233,122,54,.4);color:#F0943A}
+.lc4{background:rgba(62,154,101,.12);border-color:rgba(62,154,101,.4);color:#4CC080}
+.lc5{background:rgba(212,74,74,.12);border-color:rgba(212,74,74,.4);color:#F06464}
+
+.cu-list{display:flex;flex-direction:column;gap:8px}
+.cu{border:1px solid var(--bd);border-radius:14px;overflow:hidden;background:var(--dk2);transition:border-color .2s ease}
+.cu:hover{border-color:rgba(255,92,0,.22)}.cu.op{border-color:rgba(255,92,0,.4)}
+.cu.gai{border-color:rgba(124,58,237,.28);background:linear-gradient(140deg,rgba(124,58,237,.07),var(--dk2))}
+.cu.gai:hover{border-color:rgba(124,58,237,.45)}.cu.gai.op{border-color:rgba(124,58,237,.58)}
+.cu-hd{display:flex;align-items:center;gap:13px;padding:17px 20px;cursor:pointer;user-select:none;min-height:68px;background:none;border:none;width:100%;text-align:left;font-family:inherit}
+.cu-hd:focus-visible{outline:2px solid var(--ac);outline-offset:-2px;border-radius:13px}
+.cu-num{width:38px;height:38px;border-radius:10px;background:rgba(255,92,0,.1);border:1px solid rgba(255,92,0,.2);display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-size:13px;font-weight:800;color:var(--ac);flex-shrink:0}
+.cu.gai .cu-num{background:rgba(124,58,237,.15);border-color:rgba(124,58,237,.3);color:#A78BFA}
+.cu-tw{flex:1;min-width:0}
+.cu-tn{font-family:var(--fd);font-size:15px;font-weight:700;color:var(--tp);line-height:1.25;margin-bottom:3px}
+.cu-ts{font-size:12px;color:var(--ts);line-height:1.3}
+.cu-mx{display:flex;align-items:center;gap:7px;flex-shrink:0}
+.ailb{display:inline-flex;align-items:center;padding:3px 9px;border-radius:5px;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.ailb.lc1{background:rgba(44,91,255,.12);color:#6B90FF}.ailb.lc2{background:rgba(120,87,224,.12);color:#A278F5}
+.ailb.lc3{background:rgba(233,122,54,.12);color:#F0943A}.ailb.lc4{background:rgba(62,154,101,.12);color:#4CC080}
+.ailb.lc5{background:rgba(212,74,74,.12);color:#F06464}
+.cu-pc{font-size:11px;font-weight:700;color:var(--ac);background:rgba(255,92,0,.1);padding:3px 9px;border-radius:5px;white-space:nowrap}
+.cu.gai .cu-pc{color:#A78BFA;background:rgba(124,58,237,.12)}
+.cu-av{width:28px;height:28px;border-radius:50%;border:1px solid var(--bd);display:flex;align-items:center;justify-content:center;transition:transform .25s,border-color .2s,background .2s,color .2s;flex-shrink:0;color:rgba(255,255,255,.4)}
+.cu.op .cu-av{transform:rotate(180deg);border-color:var(--ac);background:rgba(255,92,0,.1);color:var(--ac)}
+.cu.gai.op .cu-av{border-color:#A78BFA;background:rgba(124,58,237,.1);color:#A78BFA}
+.cu-av svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.cu-bd{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.cu-bi{display:grid;grid-template-columns:1fr 1.55fr;gap:22px;padding:20px 20px 26px;border-top:1px solid var(--bd)}
+.cu-bi.full{grid-template-columns:1fr}
+.cu-sh{font-size:11px;font-weight:700;color:var(--ts);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.cu-tl{display:flex;flex-direction:column;gap:8px}
+.cu-ti{display:flex;align-items:flex-start;gap:9px;font-size:13px;color:rgba(255,255,255,.7);line-height:1.4}
+.cu-td{width:5px;height:5px;border-radius:50%;background:var(--ac);opacity:.65;flex-shrink:0;margin-top:5px}
+.cu.gai .cu-td{background:#A78BFA}
+.cu-oc{margin-top:15px;padding:10px 13px;background:rgba(255,92,0,.06);border-left:2px solid var(--ac);border-radius:0 7px 7px 0;font-size:12px;color:rgba(255,255,255,.55);line-height:1.5}
+.cu-sk{margin-top:10px;display:flex;flex-wrap:wrap;gap:5px}
+.cu-skt{font-size:11px;color:rgba(255,255,255,.38);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);padding:3px 8px;border-radius:4px}
+
+.cu-pj{background:var(--dk3);border:1px solid var(--bd);border-radius:11px;padding:14px 15px;transition:border-color .2s,transform .2s;margin-bottom:8px}
+.cu-pj:last-child{margin-bottom:0}
+.cu-pj:hover{border-color:rgba(255,92,0,.25);transform:translateY(-1px)}
+.pjnm{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:9px}
+.pjn{font-family:var(--fd);font-size:14px;font-weight:700;color:var(--tp);line-height:1.3;flex:1}
+.pjcap{background:var(--ac);color:#fff;font-size:9px;font-weight:700;padding:2px 7px;border-radius:100px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;flex-shrink:0;margin-top:2px}
+.pjpf{background:rgba(255,92,0,.07);border:1px solid rgba(255,92,0,.15);border-radius:7px;padding:8px 10px;margin-bottom:9px}
+.pjpl{font-size:10px;font-weight:700;color:var(--ac);letter-spacing:.06em;margin-bottom:2px}
+.pjpt{font-size:12px;color:rgba(255,255,255,.58);line-height:1.45}
+.pjtg{display:flex;flex-wrap:wrap;gap:4px}
+.pjt{font-size:11px;color:rgba(255,255,255,.38);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);padding:2px 7px;border-radius:4px}
+
+.ga-sg{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:4px}
+.ga-s{background:rgba(124,58,237,.08);border:1px solid rgba(124,58,237,.2);border-radius:8px;padding:10px 12px}
+.ga-sn{font-size:10px;font-weight:700;color:#A78BFA;margin-bottom:2px}
+.ga-st{font-size:12px;color:rgba(255,255,255,.72);font-weight:600;line-height:1.3}
+.ga-sc{font-size:10px;color:rgba(255,255,255,.32);margin-top:2px}
+
 /* ── RESPONSIVE ── */
 @media(max-width:1199px){
   .hero-i{grid-template-columns:1fr;gap:36px}
@@ -390,6 +464,8 @@ h3{font-family:var(--fd);font-weight:700;font-size:clamp(18px,2vw,22px);line-hei
   .tg{grid-template-columns:repeat(2,1fr)}
   .ig{grid-template-columns:1fr}
   .fg{grid-template-columns:1fr 1fr;gap:32px}
+  .cu-bi{grid-template-columns:1fr}
+  .ga-sg{grid-template-columns:1fr 1fr}
 }
 @media(max-width:767px){
   body{font-size:15px}
@@ -424,6 +500,15 @@ h3{font-family:var(--fd);font-weight:700;font-size:clamp(18px,2vw,22px);line-hei
   .ctab2{padding:64px 20px}
   .ctab2-btns{flex-direction:column;align-items:center}
   .hero-ctas .btn{font-size:14px;padding:12px 18px}
+  .trk-b{padding:9px 13px;font-size:13px}
+  .ai-prg-s{min-width:66px}
+  .cu-bi{grid-template-columns:1fr;gap:16px;padding:16px 16px 20px}
+  .ga-sg{grid-template-columns:1fr}
+  .cu-mx .ailb{display:none}
+}
+@media(max-width:480px){
+  .cu-mx{display:none}
+  .cu-tn{font-size:14px}
 }
 </style>
 </head>
@@ -714,19 +799,46 @@ h3{font-family:var(--fd);font-weight:700;font-size:clamp(18px,2vw,22px);line-hei
 </section>
 
 <!-- 07 CURRICULUM -->
-<section class="curr sp" id="curriculum" aria-label="Course curriculum">
+<section class="curr sp" id="curriculum" aria-label="AI Engineering Course Curriculum — Java and MERN Full Stack tracks">
   <div class="w">
     <div class="lbl">What You Will Study</div>
     <h2>AI Engineering Course Online — Curriculum</h2>
-    <p class="curr-intro">8 progressive units — from programming fundamentals to production-grade AI engineering. Both Java and MERN tracks follow the same AI engineering layer.</p>
-    <!-- Mobile tabs -->
-    <div class="ctabs-m" id="ctabs-m" role="tablist" aria-label="Curriculum units"></div>
-    <div class="cl">
-      <!-- Desktop sidebar -->
-      <div class="csb" id="csb" role="tablist" aria-label="Curriculum units"></div>
-      <!-- Panel -->
-      <div id="cpanel"></div>
+    <p class="curr-intro">8 progressive modules per track — from language fundamentals to production-grade GenAI engineering. Real AI projects shipped in every module.</p>
+
+    <!-- Track Toggle -->
+    <div class="trk-wrap">
+      <div class="trk-tgl" id="trk-tgl" role="tablist" aria-label="Select course track">
+        <button class="trk-b ac" id="trk-java" role="tab" aria-selected="true"
+                aria-controls="curr-java" data-track="java">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="opacity:.8"><path d="M8.851 18.56s-.917.534.653.714c1.902.218 2.874.187 4.969-.211 0 0 .552.346 1.321.646-4.699 2.013-10.633-.118-6.943-1.149zm-.427-1.962s-1.028.761.542.924c2.032.209 3.636.227 6.413-.308 0 0 .384.389.987.602-5.679 1.661-12.007.13-7.942-1.218zm4.948-8.02c1.157 1.241.288 2.358.288 2.358s2.946-1.521 1.592-3.424c-1.264-1.772-2.233-2.652 3.007-5.688 0-.001-8.217 2.051-4.887 6.754z"/></svg>
+          Java Full Stack + AI
+        </button>
+        <button class="trk-b" id="trk-mern" role="tab" aria-selected="false"
+                aria-controls="curr-mern" data-track="mern">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="opacity:.8"><path d="M11.998 0C5.372 0 0 5.373 0 12s5.372 12 11.998 12C18.626 24 24 18.627 24 12S18.626 0 11.998 0zM7.044 18.517a.614.614 0 0 1-.29.124c-.13.015-.247-.043-.307-.15L4.36 14.724a.597.597 0 0 1-.063-.246c0-.195.104-.368.26-.462l1.47-.86-1.447-2.509v6.5a.612.612 0 0 1-.612.612H2.612A.612.612 0 0 1 2 17.147V6.857c0-.338.274-.612.612-.612h1.356c.214 0 .413.112.524.295l4.025 6.978.84-1.474-3.23-5.6a.61.61 0 0 1 .53-.919h1.46a.61.61 0 0 1 .527.302l1.892 3.28 1.88-3.278a.61.61 0 0 1 .528-.304h1.455a.61.61 0 0 1 .528.921l-3.225 5.596.84 1.474 4.031-6.978a.612.612 0 0 1 .523-.295h1.356c.338 0 .612.274.612.612v10.29a.612.612 0 0 1-.612.612h-1.356a.612.612 0 0 1-.612-.612v-6.5l-1.447 2.509 1.47.86a.524.524 0 0 1 .26.462.597.597 0 0 1-.063.246l-2.087 3.767c-.06.107-.178.165-.307.15a.614.614 0 0 1-.29-.124l-2.358-1.754-2.36 1.754z"/></svg>
+          MERN Full Stack + AI
+        </button>
+        <div class="trk-sl" id="trk-sl" aria-hidden="true"></div>
+      </div>
+      <div class="trk-info" id="trk-info" aria-live="polite">7 Core Modules · 30 Days Each · 14 GenAI Sessions</div>
     </div>
+
+    <!-- AI Complexity Progression Bar -->
+    <div class="ai-prg" aria-label="AI complexity progression across modules" role="img">
+      <div class="ai-prg-s"><div class="ai-prg-d lc1">L1</div><div class="ai-prg-lbl">Oracle</div></div>
+      <div class="ai-prg-ln" aria-hidden="true"></div>
+      <div class="ai-prg-s"><div class="ai-prg-d lc2">L2</div><div class="ai-prg-lbl">Reviewer</div></div>
+      <div class="ai-prg-ln" aria-hidden="true"></div>
+      <div class="ai-prg-s"><div class="ai-prg-d lc3">L3</div><div class="ai-prg-lbl">Analyst</div></div>
+      <div class="ai-prg-ln" aria-hidden="true"></div>
+      <div class="ai-prg-s"><div class="ai-prg-d lc4">L4</div><div class="ai-prg-lbl">Microservice</div></div>
+      <div class="ai-prg-ln" aria-hidden="true"></div>
+      <div class="ai-prg-s"><div class="ai-prg-d lc5">L5</div><div class="ai-prg-lbl">Production</div></div>
+    </div>
+
+    <!-- Track Panels (populated by JS) -->
+    <div id="curr-java" role="tabpanel" aria-labelledby="trk-java"></div>
+    <div id="curr-mern" role="tabpanel" aria-labelledby="trk-mern" hidden></div>
   </div>
 </section>
 
@@ -1054,156 +1166,287 @@ h3{font-family:var(--fd);font-weight:700;font-size:clamp(18px,2vw,22px);line-hei
 </footer>
 
 <script>
-// ── Curriculum Data ──
-const units=[
-  {num:"01",name:"Programming Foundations",ai:false,
-   topics:[
-     {n:"Java Basics · Patterns & Functions",s:"Syntax, control flow, and function design"},
-     {n:"Data Structures",s:"Arrays, strings, and linked lists in depth"},
-     {n:"Time & Space Complexity",s:"Big-O analysis for every algorithm"},
-     {n:"Recursion & Backtracking",s:"Solving problems the elegant way"},
-     {n:"Problem Solving Practice",s:"LeetCode-style exercises, daily challenges"}
-   ],
-   callout:"Introduction to AI pair-programming with GitHub Copilot and code-generation LLMs — you'll use AI tooling from week one."},
-  {num:"02",name:"DSA for AI Engineers",ai:false,
-   topics:[
-     {n:"Linked Lists & Recursion",s:"Classic patterns every interviewer tests"},
-     {n:"Object-Oriented Programming",s:"OOP fundamentals and design principles"},
-     {n:"Advanced OOP",s:"Polymorphism, inheritance, abstraction"},
-     {n:"Graph Algorithms",s:"BFS, DFS, Dijkstra, topological sort"},
-     {n:"Backtracking",s:"Constraint satisfaction, N-Queens, permutations"}
-   ],
-   callout:"How graph data structures underpin knowledge graphs used in AI retrieval systems — a direct bridge to Unit 8's RAG architecture."},
-  {num:"03",name:"Core DSA + SQL",ai:false,
-   topics:[
-     {n:"Two-Pointer & Sliding Window",s:"Efficient array and string techniques"},
-     {n:"Prefix Sum & Kadane's Algorithm",s:"Subarray problems at interview speed"},
-     {n:"String Searching",s:"KMP, Z-algorithm, pattern matching"},
-     {n:"Bitwise Operations & Heaps",s:"Priority queues and bit manipulation"},
-     {n:"SQL Fundamentals",s:"Joins, aggregations, window functions"}
-   ],
-   callout:"Vector similarity as a DSA concept — how nearest-neighbour search powers semantic retrieval in Pinecone and FAISS."},
-  {num:"04",name:"Advanced DSA",ai:false,
-   topics:[
-     {n:"Stacks & Queues",s:"Monotonic stacks, deques, sliding window max"},
-     {n:"Hashing",s:"Hash maps, collision resolution, design problems"},
-     {n:"Trees & Binary Search",s:"BST, AVL, segment trees, binary search variants"},
-     {n:"System Design Foundations",s:"Scalability, load balancing, CAP theorem"},
-     {n:"Dynamic Programming",s:"Memoisation, tabulation, classic DP patterns"}
-   ],
-   callout:"Caching and indexing strategies for serving LLM responses at scale — the same principles you use in Redis and vector DB caching layers."},
-  {num:"05",name:"Full-Stack Backend — Java + Spring Boot",ai:false,
-   topics:[
-     {n:"Backend Development Fundamentals",s:"HTTP, REST, request/response lifecycle"},
-     {n:"Spring Framework Core",s:"IoC, dependency injection, Spring Boot setup"},
-     {n:"Advanced API Development",s:"Error handling, versioning, OpenAPI docs"},
-     {n:"Database Management",s:"JDBC, connection pooling, query optimisation"},
-     {n:"Spring Data JPA",s:"ORM, entity relationships, repository pattern"}
-   ],
-   callout:"Building REST endpoints that call OpenAI / Gemini APIs and stream responses to a frontend — this unit is the API backbone of every AI feature you'll ship."},
-  {num:"06",name:"Advanced Spring + AI Backend",ai:false,
-   topics:[
-     {n:"JPA Deep Dive",s:"Complex mappings, lazy loading, N+1 fixes"},
-     {n:"Data Transfer Objects (DTOs)",s:"Clean API contracts and serialisation"},
-     {n:"Integration with Java EE",s:"Servlets, filters, interceptors"},
-     {n:"Advanced API Development",s:"Rate limiting, circuit breakers, async endpoints"},
-     {n:"AI Service Architecture",s:"Wrapping LLM calls in Spring microservices"}
-   ],
-   callout:"Designing Spring Boot microservices that wrap LLM calls with retry logic, rate limiting, and token cost tracking — production-grade AI API design."},
-  {num:"07",name:"Frontend for AI Applications",ai:false,
-   topics:[
-     {n:"Core HTML & CSS",s:"Semantic markup, layouts, responsive design"},
-     {n:"JavaScript — Core, Async, DOM",s:"Promises, async/await, event-driven UI"},
-     {n:"React Fundamentals",s:"Components, hooks, state, props"},
-     {n:"AI-Powered UI Patterns",s:"Skeleton loaders, streaming text, AI suggestions"},
-     {n:"Chat Interfaces with Streaming",s:"Token-by-token rendering, Server-Sent Events"}
-   ],
-   callout:"Building real-time AI chat UIs, streaming token output, and rendering structured LLM responses in React — the frontend skills that make your AI apps feel alive."},
-  {num:"08",name:"AI Engineering Core",ai:true,
-   topics:[
-     {n:"LLMs & Advanced Prompt Engineering",s:"Transformers, tokenisation, zero-shot, chain-of-thought"},
-     {n:"Retrieval-Augmented Generation (RAG)",s:"Chunking, embeddings, Pinecone, FAISS, LangSmith eval"},
-     {n:"AI Agents & Tool Use",s:"LangChain Agents, ReAct, function calling, LangGraph"},
-     {n:"Fine-Tuning & Model Customisation",s:"LoRA, PEFT, Hugging Face, OpenAI fine-tuning"},
-     {n:"AI System Design & Deployment",s:"AWS, Docker, LLM observability, cost management"}
-   ],
-   callout:"This is where everything converges. You'll build a full RAG chatbot, an autonomous agent, and a production AI API — using GPT-4, LangChain, Pinecone, and AWS."}
-];
+// ── Curriculum V2 ──
+const ALV=['','Oracle','Reviewer','Analyst','Microservice','Production'];
 
-// ── Build Curriculum ──
-function buildCurriculum(){
-  const sb=document.getElementById('csb');
-  const mb=document.getElementById('ctabs-m');
-  const panel=document.getElementById('cpanel');
-  if(!sb||!mb||!panel)return;
+const TRACKS={
+  java:{
+    info:'7 Core Modules · 30 Days Each · 14 GenAI Sessions',
+    units:[
+      {n:'01',title:'Java Foundations',sub:'AI as an Oracle — prompt in, answer out',skill:'Basic DSA in Java',level:1,
+       topics:['Variables, data types &amp; type casting','Control flow: conditionals, loops &amp; nested logic','Arrays, 2D arrays &amp; ArrayList','Strings &amp; sorting algorithms','Time &amp; space complexity fundamentals'],
+       outcome:'Ship your first Java program and make a live LLM API call.',
+       aiStack:['Java','LLM API','Prompt Engineering'],
+       projects:[
+         {name:'AI-Powered Quiz Generator',ai:'Single API call: send topic → receive JSON of MCQs. Students prompt-engineer the question format.',tags:['Variables','Arrays','Loops','Prompt Engineering'],cap:false},
+         {name:'Smart Sorting Visualizer',ai:'AI generates plain-English commentary per algorithm step — reinforces code logic and prompting basics.',tags:['Sorting','2D Arrays','Time Complexity','LLM API'],cap:false}
+       ]},
+      {n:'02',title:'DSA: Fundamental Constructs',sub:'AI as a Code Reviewer — send code, get feedback',skill:'Intermediate DSA in Java',level:2,
+       topics:['Recursion on integers, arrays &amp; strings','Merge sort &amp; quick sort','Backtracking patterns','OOP: classes, inheritance &amp; polymorphism','Linked lists &amp; two-pointer technique'],
+       outcome:'Design multi-class systems and use AI as a real-time code reviewer.',
+       aiStack:['Java OOP','LLM API','Multi-class AI Design'],
+       projects:[
+         {name:'OOP-Based Chatbot Framework',ai:'AI handles NLU; students build multi-class dispatch + Linked List-based conversation history.',tags:['OOP','Linked List','Polymorphism','LLM NLU'],cap:false},
+         {name:'AI Maze Solver',ai:'Pass 2D grid state to LLM as context → get next-move suggestions; introduces structured LLM data passing.',tags:['Recursion','Backtracking','Structured Context','LLM'],cap:false}
+       ]},
+      {n:'03',title:'DSA: Essential Data Structures',sub:'AI with structured context — send state, get insight',skill:'Advanced DSA in Java',level:3,
+       topics:['Binary search on sorted datasets','Stacks &amp; queues (LIFO/FIFO patterns)','HashMap &amp; hashing strategies','Binary trees &amp; tree traversal algorithms'],
+       outcome:'Build search engines and use AI as a structured data interpreter and query parser.',
+       aiStack:['Java DSA','NL → Keyword Parser','AI Query Interpreter'],
+       projects:[
+         {name:'Intelligent Document Search Engine',ai:'AI converts natural-language queries → keyword searches on your HashMap index (NLP query-parsing pattern).',tags:['Hashing','Binary Search','NL Query Parser','LLM'],cap:false},
+         {name:'AI Code Review Assistant',ai:'Serialize expression tree → AI returns optimization suggestions (AST analysis pattern).',tags:['Binary Trees','Tree Traversal','AST Analysis','LLM Insights'],cap:false}
+       ]},
+      {n:'04',title:'DSA: Algorithms &amp; Databases',sub:'AI with memory — multi-turn context window usage',skill:'Advanced DSA · DBMS · SQL · OS · CN',level:3,
+       topics:['Graphs: BFS, DFS &amp; shortest path (Greedy)','Sliding window &amp; prefix sum patterns','BST operations','SQL &amp; DBMS: schema design, joins, aggregation','OS &amp; computer networking fundamentals'],
+       outcome:'Build graph-backed apps and integrate Text-to-SQL AI patterns in production.',
+       aiStack:['BFS/DFS','SQL','Text-to-SQL AI','Multi-turn LLM'],
+       projects:[
+         {name:'AI-Augmented Route Planner',ai:'After computing the optimal graph route, AI narrates the journey in natural language across multi-turn API calls.',tags:['BFS/DFS','Greedy','SQL','Multi-turn LLM'],cap:false},
+         {name:'Database Q&amp;A Bot',ai:'Text-to-SQL via AI: give LLM your DBMS schema → get valid SQL back; validate against real DB.',tags:['SQL','DBMS','Text-to-SQL','AI Chatbot'],cap:false}
+       ]},
+      {n:'05',title:'Spring Boot 1: REST APIs',sub:'AI as a microservice — call it from your REST API',skill:'Basics of Spring &amp; Spring Boot',level:4,
+       topics:['Spring MVC &amp; IoC/DI (dependency injection)','REST API design &amp; exception handling','JPA + Hibernate: ORM &amp; entity relationships','Collections framework &amp; multithreading','Git/GitHub workflows &amp; pagination/search/sort'],
+       outcome:'Build production Spring Boot APIs with AI as a dedicated, injectable service layer.',
+       aiStack:['Spring Boot','REST AI Endpoints','Async AI Processing','IOC/DI'],
+       projects:[
+         {name:'AI-Enhanced LMS',ai:'POST /ai/summarize-course &amp; /ai/suggest-next — AIService bean injected via IoC mirrors real-world Spring AI integration.',tags:['Spring Boot','JPA','IOC/DI','AI Service Layer'],cap:false},
+         {name:'Multithreaded AI Content Processor',ai:'Parallel AI calls with thread-safe aggregation, rate limiting &amp; retry logic — introduces async AI processing.',tags:['Multithreading','Async AI','Rate Limiting','Spring Batch'],cap:false}
+       ]},
+      {n:'06',title:'Spring Boot 2: Secure APIs',sub:'AI behind auth — role-based access to AI endpoints',skill:'Advanced Spring &amp; Implementation',level:4,
+       topics:['Spring Security &amp; JWT authentication','Role-based access control (RBAC)','Unit testing with JUnit &amp; AI service mocking','MongoDB integration with Spring Data','Swagger API docs &amp; email integration'],
+       outcome:'Secure AI endpoints with JWT; test AI-integrated code without burning API tokens.',
+       aiStack:['Spring Security','JWT','JUnit AI Mocking','MongoDB'],
+       projects:[
+         {name:'Secure AI-Powered BookMyShow Clone',ai:'RBAC AI access: users get AI seat recommendations; admins get AI revenue analytics. JUnit mocks AI service.',tags:['JWT','RBAC','AI Endpoints','JUnit Mock','Swagger'],cap:true}
+       ]},
+      {n:'07',title:'JavaScript &amp; Browser APIs',sub:'AI in the browser — streaming UI with real-time AI responses',skill:'Basics &amp; Advanced JavaScript',level:5,
+       topics:['DOM manipulation &amp; event-driven UI patterns','Async/Await, Promises &amp; Fetch API','ReadableStream API for token-by-token rendering','JSON parsing &amp; API orchestration','Google Sheets Clone (capstone project base)'],
+       outcome:'Build streaming AI UIs and tie the entire Java track into one full-stack AI application.',
+       aiStack:['DOM Streaming','ReadableStream','Fetch API','Spring Boot REST'],
+       projects:[
+         {name:'AI-Powered Google Sheets Extension',ai:'Streaming AI responses rendered token-by-token via ReadableStream — the same pattern powering ChatGPT\'s UI.',tags:['DOM','Streaming AI','Async/Await','ReadableStream'],cap:true},
+         {name:'Full-Stack AI Study Buddy',ai:'JS frontend → Spring Boot REST → AI API → streamed response back to DOM. Ties together the entire Java track.',tags:['End-to-End AI','Spring Boot','LMS Data','Streaming'],cap:true}
+       ]},
+      {n:'08',title:'GenAI Engineering',sub:'LLMs · Prompt Engineering · RAG · Agents · MCP · Capstone',skill:'Full Stack AI Project Integration',level:5,genai:true,
+       outcome:'Deploy production AI apps: RAG chatbot, AI agent &amp; MCP server — all from Java/Spring Boot.',
+       topics:[],
+       sessions:[
+         {n:'01',t:'How LLMs Actually Work',c:'Concepts'},{n:'02',t:'Prompt Engineering — The Real Skill',c:'Core Skill'},
+         {n:'03',t:'GPT API Deep Dive with Java',c:'Hands-on'},{n:'04',t:'OpenAI Assistants + Threads (Java SDK)',c:'Hands-on'},
+         {n:'05',t:'DALL·E, Whisper &amp; TTS via Java',c:'Hands-on'},{n:'06',t:'Fine-tuning + API Mastery',c:'Optimization'},
+         {n:'07',t:'Claude API + Anthropic Java Integration',c:'Claude'},{n:'08',t:'Claude Code — Full Walkthrough',c:'Claude'},
+         {n:'09',t:'Tool Use + MCP — Concepts',c:'Architecture'},{n:'10',t:'Build Your Own MCP Server in Java',c:'Build'},
+         {n:'11',t:'Embeddings &amp; Vector Databases (Java)',c:'Core Concept'},{n:'12',t:'RAG Pipeline in Java (Spring Boot)',c:'Core Concept'},
+         {n:'13',t:'AI Agents &amp; Agentic Workflows (LangChain4j)',c:'Agents'},{n:'14',t:'Running &amp; Deploying Local Models',c:'Local AI'}
+       ]}
+    ]
+  },
+  mern:{
+    info:'7 Core Modules · 30 Days Each · 19 GenAI Sessions',
+    units:[
+      {n:'01',title:'JS Foundations',sub:'AI as an Oracle — prompt in, answer out',skill:'Basic DSA in JavaScript',level:1,
+       topics:['Variables, data types &amp; type coercion','Control structures: conditionals, loops &amp; nested logic','Functions, arrays &amp; 2D arrays','Destructuring &amp; spread operator (ES6+)','Basic time &amp; space complexity'],
+       outcome:'Write fluent JavaScript and integrate your first structured LLM API call.',
+       aiStack:['JavaScript','LLM API','Structured Prompting'],
+       projects:[
+         {name:'AI Word Frequency Analyzer',ai:'Feed top-10 frequency arrays as context → LLM returns thematic summary. First structured AI output.',tags:['Arrays','Loops','Structured Context','LLM API'],cap:false},
+         {name:'Smart Trivia Game',ai:'AI generates question+answer JSON schema dynamically — students prompt-engineer their first structured AI output.',tags:['Conditionals','Arrays','Prompt Engineering','JSON Schema'],cap:false}
+       ]},
+      {n:'02',title:'Advanced JavaScript',sub:'AI as a Code Reviewer — send code, get feedback',skill:'Intermediate DSA in JavaScript',level:2,
+       topics:['Strings &amp; regex pattern matching','Recursion &amp; higher-order functions','Merge sort &amp; array methods (map, filter, reduce)','ES6+ features &amp; functional patterns','Time/space complexity analysis'],
+       outcome:'Handle complex string/data operations and use AI for multi-context code gap analysis.',
+       aiStack:['Strings/Regex','Multi-context Prompting','Gap Analysis AI'],
+       projects:[
+         {name:'AI Resume Keyword Scanner',ai:'Multi-context prompting: resume skills list + job description → AI returns gap analysis &amp; fit score.',tags:['Strings','Regex','Merge Sort','LLM Gap Analysis'],cap:false},
+         {name:'Recursive AI Story Builder',ai:'AI output feeds recursion — LLM generates next story-beat options at leaf nodes; infinite AI-extended narrative.',tags:['Recursion','AI State Mgmt','Branching Logic','Generative AI'],cap:false}
+       ]},
+      {n:'03',title:'HTML, CSS &amp; Frontend',sub:'AI as a Design Advisor — describe UI, get CSS',skill:'Introduction to HTML &amp; CSS',level:2,
+       topics:['HTML5 semantics, accessibility &amp; forms','CSS layouts: Flexbox &amp; Grid','Bootstrap grid &amp; responsive design','CSS animations, transitions &amp; transforms','Git/GitHub version control workflows'],
+       outcome:'Build fully responsive UIs and integrate AI-driven CSS generation on demand.',
+       aiStack:['HTML/CSS','Bootstrap','AI CSS Generator','Git/GitHub'],
+       projects:[
+         {name:'AI-Designed Portfolio Generator',ai:'Describe color scheme in plain English → AI returns valid CSS injected live as inline styles.',tags:['HTML/CSS','Flexbox','AI CSS Gen','Responsive'],cap:false},
+         {name:'Animated AI Landing Page',ai:'Pure HTML/CSS + AI chat overlay — students see how a site integrates AI without any framework.',tags:['Bootstrap','CSS Animations','AI Chat Overlay','Semantics'],cap:false}
+       ]},
+      {n:'04',title:'Browser JavaScript',sub:'AI via Fetch — async calls, promises, streamed responses',skill:'Basic &amp; Advanced JavaScript',level:3,
+       topics:['DOM manipulation &amp; event delegation','OOP in JS: classes, prototypes &amp; execution context','Promises, async/await &amp; error boundaries','Fetch API &amp; browser storage (localStorage, cookies)','Event loop &amp; THIS keyword'],
+       outcome:'Build async-first UIs and wire AI into browser applications via the Fetch API.',
+       aiStack:['Fetch API','Async/Await','Sequential AI Calls','LocalStorage'],
+       projects:[
+         {name:'AI TODO App with Smart Prioritization',ai:'Serialize DOM state → AI re-orders tasks by priority with time estimates; re-render DOM from AI JSON response.',tags:['DOM','OOP','Async/Await','AI Ranking Engine'],cap:false},
+         {name:'AI Quiz App with Adaptive Difficulty',ai:'Sequential AI calls: each question includes prior answers → AI adjusts difficulty level adaptively.',tags:['Promises','Fetch API','Adaptive AI','Cookie Persistence'],cap:false}
+       ]},
+      {n:'05',title:'Advanced JS + React',sub:'AI as a React hook — custom useAI hook with streaming',skill:'Advanced JavaScript &amp; React',level:4,
+       topics:['Closures, prototypes &amp; call/apply/bind','React: components, useState, useEffect &amp; useRef','Context API, React Router &amp; prop drilling','Material UI &amp; Vercel deployment','Custom hook patterns &amp; component abstractions'],
+       outcome:'Build reusable AI hooks and deploy React apps with live AI integrations on Vercel.',
+       aiStack:['React Hooks','Context API','Custom useAI Hook','Vercel'],
+       projects:[
+         {name:'AI Weather Dashboard',ai:'Custom useAI hook (closures + useEffect) calls AI → plain-English daily briefing shared via Context API; deployed on Vercel.',tags:['React Hooks','Context API','Custom Hook','Vercel Deploy'],cap:false},
+         {name:'GitHub Wrapper with AI Code Insights',ai:'AI summarizes repo README + commit history; useRef caches AI responses to avoid redundant API calls.',tags:['GitHub API','useRef Cache','AI Insights','Material UI'],cap:false}
+       ]},
+      {n:'06',title:'Advanced React, Redux &amp; Node',sub:'AI in the Redux store — async thunks calling AI',skill:'Advanced React · Redux · Node Intro',level:4,
+       topics:['Redux Toolkit, Thunk &amp; Saga patterns','Node.js fundamentals &amp; Express server','Express middleware, routing &amp; REST APIs','Real-time collaboration patterns','API proxying for AI endpoints'],
+       outcome:'Wire AI into Redux state and build Node-proxied AI endpoints for production apps.',
+       aiStack:['Redux Toolkit','Redux Thunk','Node/Express','AI Proxy Endpoint'],
+       projects:[
+         {name:'Personal Finance Tracker with AI Insights',ai:'aiSlice Redux thunk fires AI API call on transaction → analyses spending patterns &amp; updates insights panel.',tags:['Redux Toolkit','Async Thunk','AI Analytics','Node Proxy'],cap:false},
+         {name:'Real-Time AI Collaboration Tool',ai:'Redux saga triggers AI post-session → auto-generates meeting summary of all changes; middleware rate-limits AI calls.',tags:['Redux Saga','Event-driven AI','Rate Limiting','Real-time'],cap:false}
+       ]},
+      {n:'07',title:'Production Node.js API',sub:'AI as a production microservice — secured, streamed &amp; deployed',skill:'Advanced Node.js',level:5,
+       topics:['MongoDB + Mongoose &amp; advanced queries','Advanced Express routing &amp; middleware','WebSockets for real-time AI streaming','File uploads, streams &amp; API security','Production-ready API design &amp; e-commerce backend'],
+       outcome:'Ship a production Node API with streamed AI responses over WebSocket and SSE.',
+       aiStack:['MongoDB','WebSockets','Server-Sent Events','AI Streaming'],
+       projects:[
+         {name:'E-commerce Backend with AI Recommendations',ai:'POST /ai/recommend streams AI product picks via WebSocket using MongoDB purchase history as context.',tags:['MongoDB','WebSockets','Streaming AI','E-commerce API'],cap:true},
+         {name:'AI-Powered User Management API',ai:'GET /ai/audit-summary — AI anomaly detection on real DB logs streamed as Server-Sent Events to dashboard.',tags:['SSE Streaming','AI Security Audit','MongoDB','Production API'],cap:true}
+       ]},
+      {n:'08',title:'GenAI Engineering',sub:'LLMs · Prompt Engineering · RAG · Agents · MCP · Capstone NexaAI',skill:'Full Stack AI Project Integration',level:5,genai:true,
+       outcome:'Build and deploy NexaAI — a multi-model AI app with RAG, MCP server &amp; AI agents.',
+       topics:[],
+       sessions:[
+         {n:'01',t:'How LLMs Actually Work',c:'Concepts'},{n:'02',t:'Prompt Engineering — The Real Skill',c:'Core Skill'},
+         {n:'03',t:'GPT API Deep Dive',c:'Hands-on'},{n:'04',t:'OpenAI Assistants + Threads',c:'Hands-on'},
+         {n:'05',t:'Fine-tuning + Playground Mastery',c:'Optimization'},{n:'06',t:'Claude API + Claude.ai Features',c:'Claude'},
+         {n:'07',t:'Claude Code — Full Walkthrough',c:'Claude'},{n:'08',t:'Tool Use + MCP — Concepts',c:'Architecture'},
+         {n:'09',t:'Build Your Own MCP Server (Node.js)',c:'Build'},{n:'10',t:'Embeddings &amp; Vector Databases',c:'Core Concept'},
+         {n:'11',t:'RAG — Retrieval-Augmented Generation',c:'Core Concept'},{n:'12',t:'AI Agents &amp; Agentic Workflows',c:'Agents'},
+         {n:'13',t:'Running &amp; Deploying Local Models',c:'Local AI'},{n:'14–16',t:'Capstone: NexaAI Architecture + Build',c:'Capstone'},
+         {n:'17–18',t:'Capstone: Advanced Features + Deploy',c:'Capstone'},{n:'19',t:'Demo Day + Career Roadmap',c:'Wrap-up'}
+       ]}
+    ]
+  }
+};
 
-  units.forEach((u,i)=>{
-    // Sidebar tab
-    const t=document.createElement('button');
-    t.className='ctab'+(i===0?' ac':'');
-    t.setAttribute('role','tab');
-    t.setAttribute('aria-selected',i===0?'true':'false');
-    t.setAttribute('aria-controls','cp-'+i);
-    t.setAttribute('id','ct-'+i);
-    t.setAttribute('tabindex',i===0?'0':'-1');
-    t.innerHTML=`<span class="tnum">${u.num}</span><span class="tnm">${u.name}</span>${u.ai?'<span class="taibl">AI Module</span>':''}`;
-    t.addEventListener('click',()=>switchUnit(i));
-    t.addEventListener('keydown',e=>{
-      if(e.key==='ArrowDown'){e.preventDefault();switchUnit(Math.min(i+1,units.length-1));}
-      if(e.key==='ArrowUp'){e.preventDefault();switchUnit(Math.max(i-1,0));}
-    });
-    sb.appendChild(t);
+let activeTrk='java';
 
-    // Mobile tab (clone)
-    const tm=t.cloneNode(true);
-    tm.addEventListener('click',()=>switchUnit(i));
-    mb.appendChild(tm);
-
-    // Panel
-    const p=document.createElement('div');
-    p.className='cpn'+(i===0?' ac':'');
-    p.id='cp-'+i;
-    p.setAttribute('role','tabpanel');
-    p.setAttribute('aria-labelledby','ct-'+i);
-    p.innerHTML=`
-      <div class="put">${u.ai?'AI-Dedicated Module':'Unit '+u.num}</div>
-      <div class="ptitle">${u.name}</div>
-      <div class="ptopics">${u.topics.map(tp=>`
-        <div class="tp">
-          <div class="tpdot${u.ai?' a':''}"></div>
-          <div><div class="tpn">${tp.n}</div><div class="tps">${tp.s}</div></div>
-        </div>`).join('')}
-      </div>
-      <div class="aical">
-        <div class="aical-l">AI Integration</div>
-        <div class="aical-t">${u.callout}</div>
-      </div>`;
-    panel.appendChild(p);
-  });
+function positionSlider(track){
+  const btn=document.getElementById('trk-'+track);
+  const sl=document.getElementById('trk-sl');
+  if(!btn||!sl)return;
+  sl.style.left=btn.offsetLeft+'px';
+  sl.style.width=btn.offsetWidth+'px';
 }
 
-function switchUnit(idx){
-  const sb=document.getElementById('csb');
-  const mb=document.getElementById('ctabs-m');
-  const panel=document.getElementById('cpanel');
-  sb.querySelectorAll('.ctab').forEach((t,i)=>{
-    const a=i===idx;
-    t.className='ctab'+(a?' ac':'');
-    t.setAttribute('aria-selected',a);
-    t.setAttribute('tabindex',a?'0':'-1');
-    if(a)t.focus();
+function switchTrack(track){
+  if(track===activeTrk)return;
+  activeTrk=track;
+  document.querySelectorAll('.trk-b').forEach(b=>{
+    const a=b.dataset.track===track;
+    b.classList.toggle('ac',a);
+    b.setAttribute('aria-selected',String(a));
   });
-  mb.querySelectorAll('.ctab').forEach((t,i)=>{
-    const a=i===idx;
-    t.className='ctab'+(a?' ac':'');
-    t.setAttribute('aria-selected',a);
-  });
-  panel.querySelectorAll('.cpn').forEach((p,i)=>{
-    p.className='cpn'+(i===idx?' ac':'');
-  });
-  // Scroll mobile tab into view
-  const mTabs=mb.querySelectorAll('.ctab');
-  if(mTabs[idx])mTabs[idx].scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});
+  positionSlider(track);
+  const infoEl=document.getElementById('trk-info');
+  if(infoEl)infoEl.textContent=TRACKS[track].info;
+  document.getElementById('curr-java').hidden=track!=='java';
+  document.getElementById('curr-mern').hidden=track!=='mern';
+  const panel=document.getElementById('curr-'+track);
+  if(!panel.querySelector('.cu-list'))buildTrack(track);
+}
+
+function buildTrack(track){
+  const panel=document.getElementById('curr-'+track);
+  if(!panel)return;
+  const list=document.createElement('div');
+  list.className='cu-list';
+  TRACKS[track].units.forEach((unit,idx)=>list.appendChild(createUnit(unit,idx,track)));
+  panel.innerHTML='';
+  panel.appendChild(list);
+  openUnit(track,0);
+}
+
+function createUnit(unit,idx,track){
+  const el=document.createElement('div');
+  el.className='cu'+(unit.genai?' gai':'');
+  const pc=unit.genai?(unit.sessions.length+' Sessions'):(unit.projects.length+' AI Projects');
+  el.innerHTML=`
+    <button class="cu-hd" aria-expanded="false" aria-controls="cubd-${track}-${idx}" id="cuhd-${track}-${idx}">
+      <div class="cu-num">${unit.n}</div>
+      <div class="cu-tw">
+        <div class="cu-tn">${unit.title}</div>
+        <div class="cu-ts">${unit.sub}</div>
+      </div>
+      <div class="cu-mx">
+        <span class="ailb lc${unit.level}" aria-label="AI Complexity Level ${unit.level}: ${ALV[unit.level]}">L${unit.level} ${ALV[unit.level]}</span>
+        <span class="cu-pc">${pc}</span>
+      </div>
+      <div class="cu-av" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div>
+    </button>
+    <div class="cu-bd" id="cubd-${track}-${idx}" role="region" aria-labelledby="cuhd-${track}-${idx}">
+      ${unit.genai?buildGenAIBody(unit):buildUnitBody(unit)}
+    </div>`;
+  el.querySelector('.cu-hd').addEventListener('click',()=>toggleUnit(el));
+  return el;
+}
+
+function buildUnitBody(u){
+  const topics=u.topics.map(t=>`<div class="cu-ti"><div class="cu-td"></div><span>${t}</span></div>`).join('');
+  const stack=u.aiStack.map(s=>`<span class="cu-skt">${s}</span>`).join('');
+  const projs=u.projects.map(p=>`
+    <div class="cu-pj">
+      <div class="pjnm"><div class="pjn">${p.name}</div>${p.cap?'<span class="pjcap">Capstone</span>':''}</div>
+      <div class="pjpf"><div class="pjpl">⚡ AI Feature</div><div class="pjpt">${p.ai}</div></div>
+      <div class="pjtg">${p.tags.map(t=>`<span class="pjt">${t}</span>`).join('')}</div>
+    </div>`).join('');
+  return `<div class="cu-bi">
+    <div>
+      <div class="cu-sh">What You'll Master</div>
+      <div class="cu-tl">${topics}</div>
+      <div class="cu-oc">Outcome: ${u.outcome}</div>
+      <div class="cu-sk">${stack}</div>
+    </div>
+    <div>
+      <div class="cu-sh">AI Projects You'll Ship</div>
+      ${projs}
+    </div>
+  </div>`;
+}
+
+function buildGenAIBody(u){
+  const sess=u.sessions.map(s=>`
+    <div class="ga-s">
+      <div class="ga-sn">Session ${s.n}</div>
+      <div class="ga-st">${s.t}</div>
+      <div class="ga-sc">${s.c}</div>
+    </div>`).join('');
+  return `<div class="cu-bi full">
+    <div>
+      <div class="cu-sh">GenAI Sessions — Build real AI systems from scratch</div>
+      <div class="ga-sg">${sess}</div>
+      <div class="cu-oc" style="margin-top:16px">Outcome: ${u.outcome}</div>
+    </div>
+  </div>`;
+}
+
+function openUnit(track,idx){
+  const panel=document.getElementById('curr-'+track);
+  if(!panel)return;
+  const el=panel.querySelectorAll('.cu')[idx];
+  if(!el)return;
+  el.classList.add('op');
+  const hd=el.querySelector('.cu-hd');
+  const bd=el.querySelector('.cu-bd');
+  hd.setAttribute('aria-expanded','true');
+  bd.style.maxHeight=bd.scrollHeight+'px';
+}
+
+function toggleUnit(el){
+  const hd=el.querySelector('.cu-hd');
+  const bd=el.querySelector('.cu-bd');
+  const isOpen=el.classList.contains('op');
+  el.classList.toggle('op',!isOpen);
+  hd.setAttribute('aria-expanded',String(!isOpen));
+  bd.style.maxHeight=isOpen?'0':bd.scrollHeight+'px';
+}
+
+function initCurriculum(){
+  buildTrack('java');
+  positionSlider('java');
+  document.getElementById('trk-java').addEventListener('click',()=>switchTrack('java'));
+  document.getElementById('trk-mern').addEventListener('click',()=>switchTrack('mern'));
+  // Reposition slider on resize
+  window.addEventListener('resize',()=>positionSlider(activeTrk),{passive:true});
 }
 
 // ── Nav scroll ──
@@ -1267,7 +1510,7 @@ document.querySelectorAll('.rv').forEach(el=>ro.observe(el));
 });
 
 // ── Init ──
-buildCurriculum();
+initCurriculum();
 </script>
 </body>
 </html>
